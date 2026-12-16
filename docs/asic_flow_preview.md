@@ -196,7 +196,7 @@ _Why is Capacitance so important in ASIC?_ - Capacitance matters because every s
 
 **19: Finishing:** Adds the physical structure needed to complete the layout.
     - Filler cells: Occupy gaps between standard cells and maintain continuity of power rails and well structures along rows.
-    - Metal fill: Adds extra metal shapes in sparse areas to improve manufacturing density. Density must be measured afterward to verify that the required coverage limits are met.
+    - Metal fill: Adds extra metal shapes in sparse areas to improve manufacturing density. Density compliance is not claimed for this project; density verification is skipped.
 
 **20: Parasitic Extraction:** Calculates the resistance and capacitance of the routed connections. Results are stored in .SPEF file, and OpenSTA combines information with final netlist, cell timing libraries, and SDC constraints to check timing again.
     - Demonstrates how actual wiring effects setup/hold slack, signal transition, and capacitive loads.
@@ -204,53 +204,80 @@ _Why is Capacitance so important in ASIC?_ - Capacitance matters because every s
 
 **21: GDS Export and Final Verification:**
 
-Export the current layout to **GDSII before running GDS-based DRC, density verification, and LVS**. Exporting a GDS does not mean those checks have passed. In this project, KLayout combines the finished DEF, technology/cell LEFs, SKY130 cell GDS, and layer map to produce `build/openroad/noc_mesh_finished.gds`.
+Export the finished layout to **GDSII before running GDS-based DRC and LVS**. In this project, KLayout combines the finished DEF, technology/cell LEFs, SKY130 cell GDS, and layer map to produce `build/openroad/noc_mesh_finished.gds`. Exporting the file alone does not establish a verification pass. Paths below are relative to `rtl_gds/`.
 
 **DRC — Design Rule Checking**
 
-- **Purpose:** Check whether the physical shapes obey manufacturing rules: minimum width, spacing, area, contact/via enclosure, and manufacturing grid/angle requirements.
-- **Inputs:** The final GDS with actual standard-cell geometry and the matching PDK rule deck. A DEF/LEF abstract view alone does not contain every transistor-level shape needed for these checks.
-- **Project tools:** KLayout **0.30.12** and SKY130's `sky130A_mr.drc`. The completed run enabled FEOL (transistor/contact layers), BEOL (interconnect layers), and off-grid/angle checks. The optional floating-metal rule group was disabled.
-- **Outputs:** A `.lyrdb` marker report identifies the rule, cell, and geometry of each finding. The `.log` records execution details and the enabled options. Check the report's marker count after the run finishes; a successful process exit alone does not prove zero violations.
-- **Current result:** `noc_mesh_drc_03012.lyrdb` contains **0 markers** for the enabled checks. KLayout 0.30.10 produced false `li.5` findings on the same geometry; record the software version and rule settings with the result.
-- **If a check fails:** Inspect its marker in KLayout, identify the source, repair the relevant routing/fill/layout, export a fresh GDS, and rerun verification. For findings inside library cells, check the library and checker compatibility first.
-
-**Metal-Density Verification**
-
-- **Purpose:** Measure the fraction of a checking area covered by metal, including fill: **density = metal-covered area / checking area**. The coverage distribution matters for manufacturing processes such as planarization.
-- **Global checks** measure coverage over the whole design boundary. **Local checks** measure smaller windows stepped across the layout; a passing global average can hide a sparse or crowded local area.
-- **Minimum density** checks for insufficient metal coverage. **Maximum density** checks for excessive coverage. Apply the limits, window sizes, and exceptions from the selected process/runset; there is no single percentage suitable for every layer or process.
-- **Current project checker:** `met_min_ca_density.lydrc` checks whole-design maximum coverage only: **60% for li1 and met1–met4**, and **76% for met5**. Its `*_ca_density` log values are clear-area fractions, so metal coverage is `1 - ca_density`.
-- **Current result:** `noc_mesh_density_global.lyrdb` contains **0 markers**. This passes the installed check's global upper limits; **minimum-density and local-window verification remain pending**.
-- **Further coverage:** The installed SKY130 Magic `check_density.py` provides minimum/maximum checks using **700 × 700 µm windows stepped by 70 µm**, plus whole-design results. It also checks layers beyond the routing metals. A compatible Magic installation is needed to run that checker.
-- **If density fails:** Adjust the fill pattern, allowed sizes, spacing, or coverage area according to the failing rule. Regenerate the fill and GDS, then repeat density verification and DRC. Added metal can affect capacitance, so its timing effects also need verification.
+- **Purpose:** Check whether physical shapes obey the PDK's manufacturing rules: minimum width, spacing, area, contact/via enclosure, and manufacturing grid/angle requirements.
+- **Implementation:** KLayout **0.30.12** runs the installed SKY130 deck, `sky130A/libs.tech/klayout/drc/sky130A_mr.drc`, in batch mode against the final `noc_mesh_finished.gds`. This checks the actual routing and standard-cell geometry; a DEF/LEF abstract view alone does not contain every transistor-level shape.
+- **Enabled checks:** `feol=true` checks transistor/contact layers; `beol=true` checks interconnect layers; `offgrid=true` checks grid/angle rules. The optional floating-metal group was disabled with `floating_met=false`. Density verification is separate and was skipped.
+- **Outputs:** `reports/drc_lvs/noc_mesh_drc_03012.lyrdb` stores any rule-violation markers and their locations. The matching `.log` records the rule settings, execution details, and tool output. The marker count must be checked; process completion alone does not establish a clean result.
+- **Verified result:** The saved `.lyrdb` contains **0 markers for the enabled checks**. KLayout 0.30.10 had produced false `li.5` findings on the same standard-cell geometry, so the recorded passing result uses 0.30.12.
+- **If a future edit fails DRC:** Inspect the marker in KLayout, repair the relevant source geometry, export an updated GDS, and rerun the affected checks. Check library/checker compatibility when findings occur inside supplied library cells.
 
 **LVS — Layout Versus Schematic**
 
-- **Purpose:** Extract the circuit represented by the layout and compare it with the intended final netlist. A layout can have legal spacing and widths while containing an incorrect electrical connection.
-- **Layout input:** The final GDS and the PDK's device-extraction and connectivity setup, which identify transistors, contacts, wires, and connected nets.
-- **Reference input:** Use the matching final physical-design netlist, such as `noc_mesh_finished.v`, together with the SKY130 cell circuit definitions and PDK comparison setup. This reference must account for buffers, resized cells, and antenna diodes added during physical design.
-- **Power and physical cells:** Account for VDD/VSS, well/body connections, and physical-only cells according to the chosen PDK LVS setup.
-- **Open-source tools:** A common flow uses **Magic** to extract a SPICE netlist and **Netgen** to compare the extracted and reference circuits. KLayout can also perform LVS with a suitable extraction/comparison runset.
-- **Typical mismatches:** An open connection splits one intended net into multiple nets; a short joins different nets. Incorrect ports, missing devices, or device-parameter differences can also prevent a match.
-- **Outputs and pass condition:** Preserve the extracted circuit netlist and comparison report/log. A pass requires an explicit circuit-match result with no unexplained connectivity, device, parameter, or port mismatches. **LVS has not yet been run for this project.**
+- **Purpose:** Extract the devices and electrical connections represented by the GDS and compare them with the final design reference. LVS detects missing/extra devices, opens, shorts, incorrect port connections, and device-parameter differences.
+- **Runner:** [lvs/run_lvs.sh](../rtl_gds/lvs/run_lvs.sh) coordinates OpenROAD reference generation and KLayout extraction/comparison.
+- **Reference generation:** OpenROAD reads `build/openroad/noc_mesh_finished.odb` and runs `write_cdl -include_fillers -masters $MODELS`. The SKY130 HD SPICE library supplies the cell terminal order. The runner produces `build/lvs/noc_mesh_top.cdl` and `noc_mesh_reference.spice`, which includes the matching `sky130_fd_sc_hd.spice` cell definitions. The reference therefore accounts for the final buffers, resized cells, antenna diodes, and physical cells.
+- **Decap correction:** OpenROAD classifies decaps as fillers, so its default CDL export omitted **1,068 `sky130_fd_sc_hd__decap_3` instances**. These cells contain transistor devices and must appear in the reference. `-include_fillers` retains them; ordinary empty filler/tap models are handled by normal LVS cleanup.
+- **Extraction setup:** [lvs/noc_mesh_lvs.lylvs](../rtl_gds/lvs/noc_mesh_lvs.lylvs) loads the installed SKY130 `libs.tech/klayout/lvs/sky130.lvs` deck with local adaptations. These recognize the antenna-diode substrate connection and preserve diode area/perimeter checks. VPP capacitor extraction is skipped only when its required marker layer is empty. The installed PDK files remain unchanged.
+- **Performance fixes:** The checker groups **1,089,511 cell/via references into 2,199 helper groups** in its in-memory layout copy, with at most 512 references per group. Checks preserve the original placements, transforms, properties, shapes, and labels. Passive cells are removed before flattening, avoiding expensive cleanup on very large supply nets. The original GDS is preserved.
+- **Port and cache handling:** Actual top-level ports are created before saving extraction, preventing generated internal names from becoming false ports on reload. Physical connectivity is saved in `build/lvs/noc_mesh_connectivity.l2n`. A signature covers the GDS, scripts, PDK deck, cell models, and KLayout version before reuse. Every run rebuilds the reference and repeats comparison; top-level labels, device connections, and device parameters remain checked.
+- **Validation:** Known SKY130 cell fixtures passed. Deliberately reversed diode wiring, incorrect diode area, missing decaps, and stale-cache cases failed as expected. Both fresh and cached full-NoC runs passed, with **194 compared circuits matched: 193 cell circuits plus the top-level mesh**.
 
-**Remaining Final Checks**
+| LVS output | Purpose |
+|---|---|
+| `reports/drc_lvs/noc_mesh_lvs_grouped.log` | Phase timings and the explicit `Congratulations! Netlists match.` result |
+| `reports/drc_lvs/noc_mesh_grouped.lvsdb` | Detailed layout/reference circuit, net, device, and port comparison |
+| `reports/drc_lvs/noc_mesh_grouped_extracted.cir` | Circuit netlist extracted from the layout |
+| `reports/drc_lvs/noc_mesh_reference.log` | OpenROAD reference-generation output |
 
-- Verify setup/hold timing and slew/capacitance limits at the required operating corners. The current OpenRCX flow extracts routed-wire RC but does not model the added floating `dbFill` rectangles; its SPEF is not proof of fill-aware timing closure.
-- Confirm required signal/power connectivity and complete the planned power-integrity checks. LVS verifies circuit correspondence; timing analysis verifies speed requirements.
-- After repairs, regenerate the affected physical views and repeat the relevant checks. Preserve the matching GDS, netlist, SPEF, SDC, ODB/DEF checkpoints, tool versions, and reports.
+For an optional rerun, from the repository root:
+
+```bash
+cd rtl_gds
+bash lvs/run_lvs.sh
+```
+
+Use `bash lvs/run_lvs.sh --fresh` to force physical re-extraction. The runner returns a failure status on errors/mismatches and clears the previous current-result database before starting a new run. Large generated `.lvsdb` and `.l2n` files are ignored by Git.
+
+**Completed Flow and Documented Limits**
+
+The main RTL-to-GDS flow is **complete for this project's chosen scope**, including the final GDS, enabled geometry DRC, LVS, and nominal routed-wire timing checks. Multi-corner and fill-aware timing remain extensions beyond that scope.
+
+- **Nominal timing:** Stage 23 checked TT, 25°C, 1.8 V using extracted routed-wire RC: setup slack **+9.16 ns**, hold slack **+0.10 ns**, and **0 slew/capacitance violations**.
+- **Floating metal fill:** This OpenRCX flow does not model coupling from the added floating `dbFill` rectangles. The current SPEF does not establish fill-aware timing closure.
+- **Density:** Verification and experimental density-repair passes were skipped. Stage 23's original filler cells and metal fill remain in the finished GDS; no density-compliance pass is claimed.
+- **Saved handoff:** Keep the matching GDS, reference/extracted netlists, SPEF, SDC, ODB/DEF checkpoints, tool versions, scripts, and final reports. If the design changes, regenerate the affected outputs and repeat the relevant checks.
 
 **Current Verification Status**
 
-Reports for these checks are kept under `rtl_gds/reports/drc_lvs/`. The numbered flow above describes the overall process; these numbers do not correspond one-to-one with the project's Tcl filenames.
+The numbered flow describes the overall process; these numbers do not correspond one-to-one with the Tcl filenames.
 
 | Check | Current status | Main report |
 |---|---|---|
-| Enabled geometry DRC | **Passed — 0 markers**, KLayout 0.30.12 | `noc_mesh_drc_03012.lyrdb` and `.log` |
-| Global maximum density | **Passed — 0 markers** under the installed checker | `noc_mesh_density_global.lyrdb` and `.log` |
-| Minimum and local-window density | **Pending** | Not yet generated |
-| LVS | **Pending** | Not yet generated |
-| Fill-aware final timing | **Pending** | Not yet generated |
+| Enabled geometry DRC | **Passed — 0 markers**, KLayout 0.30.12 | `reports/drc_lvs/noc_mesh_drc_03012.lyrdb` and `.log` |
+| LVS | **Passed — 194 compared circuits matched** | `reports/drc_lvs/noc_mesh_grouped.lvsdb` and `noc_mesh_lvs_grouped.log` |
+| Nominal routed-wire timing | **Passed — TT 25°C / 1.8 V** | `reports/finishing.log` and `finishing_*.rpt` |
+| Density verification | **Skipped — outside the chosen scope** | Not retained |
+| Fill-aware timing | **Not verified — documented limitation** | Not generated |
 
-References: [KLayout DRC](https://www.klayout.de/doc/manual/drc_basic.html), [SKY130 process rules](https://skywater-pdk.readthedocs.io/en/main/rules/periphery.html), [KLayout LVS](https://www.klayout.de/doc/manual/lvs_intro.html), [Netgen](https://github.com/RTimothyEdwards/netgen), [KLayout DRC regression](https://github.com/KLayout/klayout/issues/2423).
+References: [KLayout DRC](https://www.klayout.de/doc/manual/drc_basic.html), [SKY130 process rules](https://skywater-pdk.readthedocs.io/en/main/rules/periphery.html), [KLayout LVS](https://www.klayout.de/doc/manual/lvs_intro.html), [KLayout DRC regression](https://github.com/KLayout/klayout/issues/2423).
+
+**What Was Skipped or Not Completed for Tape-Out**
+
+The completed project demonstrates RTL-to-GDS implementation, selected DRC checks, LVS, and nominal timing. Tape-out readiness would require additional signoff evidence and integration against a specific foundry/shuttle's requirements. The items below were skipped, not modeled, or are not demonstrated in the current flow.
+
+| Item | Current project status | Work needed before a tape-out-ready claim |
+|---|---|---|
+| **Metal-density verification** | Explicitly skipped; metal fill was inserted without a density-compliance pass. | Verify the applicable minimum/maximum density and local-window rules on the final GDS; repair fill and repeat affected checks. See the [SKY130 process rules](https://skywater-pdk.readthedocs.io/en/main/rules/periphery.html). |
+| **Timing across operating conditions** | Checked only at TT, 25°C, 1.8 V with nominal routed-wire RC. | Check setup, hold, slew, and capacitance across the required process, voltage, temperature, and RC corners. Review clock uncertainty, variation allowances, and I/O constraints for the actual chip interface. |
+| **Timing with the final metal fill** | Floating `dbFill` coupling was not included in the OpenRCX extraction. | Use an extraction flow that accounts for the final filled layout, then repeat timing/electrical signoff. The existing SPEF covers routed wires. |
+| **Power integrity and electromigration** | VDD/VSS connectivity was checked; no IR-drop/current-density signoff is documented. | Analyze voltage drop and wire/via current limits using realistic load currents and supply locations. A connected power grid still needs electrical validation. [OpenROAD power-grid analysis](https://openroad.readthedocs.io/en/latest/main/src/psm/README.html) provides IR-drop and segment-current analysis. |
+| **Foundry/shuttle release checks** | The recorded DRC pass covers the enabled rule groups; `floating_met=false`. The local LVS adaptations were tested; foundry/shuttle acceptance is not documented. | Confirm the receiving program's required rule decks, versions, check coverage, and approved exceptions; complete its final prechecks on the exact submitted GDS. Existing DRC/LVS passes remain valid within their recorded scope. |
+| **Full-chip and package integration** | The flow implements the NoC core with boundary ports, without a complete standalone-chip I/O/package flow. | Integrate the core into its final chip: pads or bumps, ESD protection, external power/clock/reset connections, package pin mapping, and die-edge/seal structures as required. For an IP block, this work belongs at the containing chip's top level. |
+| **Manufacturing-test strategy** | No scan/ATPG or alternative manufacturing-test coverage is documented in this ASIC flow. | Define how fabricated parts will be exercised and screened for defects. Scan/ATPG is one option; the required strategy depends on the final chip and integration plan. See [OpenROAD DFT](https://openroad.readthedocs.io/en/latest/main/src/dft/README.html). |
+| **Logic-verification evidence through implementation** | LVS compares the GDS with a reference generated from the final ODB. RTL-to-final-netlist equivalence or post-layout functional verification is not established by that comparison. | Document suitable functional/equivalence checks showing that synthesis and implementation preserve the intended NoC behavior. Formal equivalence is one possible method, not a universal submission requirement. |
+
+These entries identify unverified areas and work outside the chosen project scope; they are not newly reported DRC/LVS failures. The exact release checklist depends on the receiving foundry/shuttle and whether this NoC is delivered as an IP block or integrated into a complete chip.

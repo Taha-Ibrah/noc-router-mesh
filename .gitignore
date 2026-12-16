@@ -9,3 +9,9 @@
 # Generated physical layouts; retain locally and regenerate from flow scripts.
 /rtl_gds/build/openroad/*.def
 /rtl_gds/build/openroad/*.gds
+/rtl_gds/build/openroad/*.gds.gz
+!/rtl_gds/build/openroad/noc_mesh_finished.gds.gz
+
+# Generated LVS extraction databases and connectivity checkpoints.
+/rtl_gds/build/lvs/*.l2n*
+/rtl_gds/reports/drc_lvs/*.lvsdb

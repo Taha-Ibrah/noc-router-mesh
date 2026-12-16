@@ -1,0 +1,1509 @@
+Scanning for db plugins: /Users/taha.ibrah/.klayout/db_plugins
+Scanning for db plugins: /Users/taha.ibrah/.klayout/i686-linux-clang/db_plugins
+Scanning for db plugins: /Applications/klayout.app/Contents/MacOS/db_plugins
+Loading plugin: /Applications/klayout.app/Contents/MacOS/db_plugins/libcif.0.dylib
+Loading plugin: /Applications/klayout.app/Contents/MacOS/db_plugins/libdxf.0.dylib
+Loading plugin: /Applications/klayout.app/Contents/MacOS/db_plugins/libgds2.0.dylib
+Loading plugin: /Applications/klayout.app/Contents/MacOS/db_plugins/liblefdef.0.dylib
+Loading plugin: /Applications/klayout.app/Contents/MacOS/db_plugins/liblstream.0.dylib
+Loading plugin: /Applications/klayout.app/Contents/MacOS/db_plugins/libmag.0.dylib
+Loading plugin: /Applications/klayout.app/Contents/MacOS/db_plugins/libmaly.0.dylib
+Loading plugin: /Applications/klayout.app/Contents/MacOS/db_plugins/libnet_tracer.0.dylib
+Loading plugin: /Applications/klayout.app/Contents/MacOS/db_plugins/liboasis.0.dylib
+Loading plugin: /Applications/klayout.app/Contents/MacOS/db_plugins/libpcb.0.dylib
+Scanning for db plugins: /Applications/klayout.app/Contents/MacOS/i686-linux-clang/db_plugins
+Scanning for db plugins: /Applications/klayout.app/Contents/Frameworks/db_plugins
+Scanning for lay plugins: /Users/taha.ibrah/.klayout/lay_plugins
+Scanning for lay plugins: /Users/taha.ibrah/.klayout/i686-linux-clang/lay_plugins
+Scanning for lay plugins: /Applications/klayout.app/Contents/MacOS/lay_plugins
+Loaded plugin '/Applications/klayout.app/Contents/MacOS/lay_plugins/libbool_ui.0.dylib'
+Loaded plugin '/Applications/klayout.app/Contents/MacOS/lay_plugins/libcif_ui.0.dylib'
+Loaded plugin '/Applications/klayout.app/Contents/MacOS/lay_plugins/libcommon_ui.0.dylib'
+Loaded plugin '/Applications/klayout.app/Contents/MacOS/lay_plugins/libd25_ui.0.dylib'
+Loaded plugin '/Applications/klayout.app/Contents/MacOS/lay_plugins/libdensity_map_ui.0.dylib'
+Loaded plugin '/Applications/klayout.app/Contents/MacOS/lay_plugins/libdiff_ui.0.dylib'
+Loaded plugin '/Applications/klayout.app/Contents/MacOS/lay_plugins/libdxf_ui.0.dylib'
+Loaded plugin '/Applications/klayout.app/Contents/MacOS/lay_plugins/libgds2_ui.0.dylib'
+Loaded plugin '/Applications/klayout.app/Contents/MacOS/lay_plugins/libimport_ui.0.dylib'
+Loaded plugin '/Applications/klayout.app/Contents/MacOS/lay_plugins/liblay_plugin.0.dylib'
+Loaded plugin '/Applications/klayout.app/Contents/MacOS/lay_plugins/liblefdef_ui.0.dylib'
+Loaded plugin '/Applications/klayout.app/Contents/MacOS/lay_plugins/libmag_ui.0.dylib'
+Loaded plugin '/Applications/klayout.app/Contents/MacOS/lay_plugins/libmaly_ui.0.dylib'
+Loaded plugin '/Applications/klayout.app/Contents/MacOS/lay_plugins/libnet_tracer_ui.0.dylib'
+Loaded plugin '/Applications/klayout.app/Contents/MacOS/lay_plugins/liboasis_ui.0.dylib'
+Loaded plugin '/Applications/klayout.app/Contents/MacOS/lay_plugins/libpcb_ui.0.dylib'
+Loaded plugin '/Applications/klayout.app/Contents/MacOS/lay_plugins/libxor_ui.0.dylib'
+Scanning for lay plugins: /Applications/klayout.app/Contents/MacOS/i686-linux-clang/lay_plugins
+Scanning for lay plugins: /Applications/klayout.app/Contents/Frameworks/lay_plugins
+Registering class as Ruby module: QAccessibleActionInterface_Native
+Registering class as Ruby module: QAudioSystemFactoryInterface_Native
+Registering class as Ruby module: QMediaServiceProviderFactoryInterface_Native
+Registering class as Ruby module: QSurface
+Registering class as Ruby module: QGraphicsItem_Native
+Registering class as Ruby module: QGraphicsLayoutItem_Native
+Registering class as Ruby module: QLayoutItem_Native
+Registering class as Ruby module: QPaintDevice_Native
+Registering class as Ruby module: QXmlErrorHandler_Native
+Registering class as Ruby module: QXmlDTDHandler_Native
+Registering class as Ruby module: QXmlEntityResolver
+Registering class as Ruby module: QXmlLexicalHandler_Native
+Registering class as Ruby module: QXmlDeclHandler_Native
+Registering class as Ruby module: QMediaBindableInterface_Native
+Registering class as Ruby module: QPagedPaintDevice_Native
+Scanning for db plugins: /Applications/klayout.app/Contents/Frameworks/db_plugins
+Loading plugin: /Applications/klayout.app/Contents/Frameworks/db_plugins/libcif.0.dylib
+Loading plugin: /Applications/klayout.app/Contents/Frameworks/db_plugins/libdxf.0.dylib
+Loading plugin: /Applications/klayout.app/Contents/Frameworks/db_plugins/libgds2.0.dylib
+Loading plugin: /Applications/klayout.app/Contents/Frameworks/db_plugins/liblefdef.0.dylib
+Loading plugin: /Applications/klayout.app/Contents/Frameworks/db_plugins/liblstream.0.dylib
+Loading plugin: /Applications/klayout.app/Contents/Frameworks/db_plugins/libmag.0.dylib
+Loading plugin: /Applications/klayout.app/Contents/Frameworks/db_plugins/libmaly.0.dylib
+Loading plugin: /Applications/klayout.app/Contents/Frameworks/db_plugins/libnet_tracer.0.dylib
+Loading plugin: /Applications/klayout.app/Contents/Frameworks/db_plugins/liboasis.0.dylib
+Loading plugin: /Applications/klayout.app/Contents/Frameworks/db_plugins/libpcb.0.dylib
+Warning: Class SimplePolygon: no Python mapping for method (reserved word) break
+Warning: Class DSimplePolygon: no Python mapping for method (reserved word) break
+Warning: Class Polygon: no Python mapping for method (reserved word) break
+Warning: Class DPolygon: no Python mapping for method (reserved word) break
+Warning: Class QJsonArray_Iterator: no Python mapping for method ->
+Warning: Class QJsonArray_Const_iterator: no Python mapping for method ->
+Warning: Class QJsonObject_Iterator: no Python mapping for method ->
+Warning: Class QJsonObject_Const_iterator: no Python mapping for method ->
+Warning: Class QJsonValuePtr: no Python mapping for method ->
+Warning: Class QJsonValueRefPtr: no Python mapping for method ->
+Warning: Class QRandomGenerator: no Python mapping for method (reserved word) global
+Warning: Class QRandomGenerator64: no Python mapping for method (reserved word) global
+Warning: Class QDrag_Native: no Python mapping for method (reserved word) exec
+Warning: Class QDrag_Native: no Python mapping for method (reserved word) exec
+Warning: Class QSqlDatabase: no Python mapping for method (reserved word) exec
+Warning: Class QSqlResult: no Python mapping for method (reserved word) exec
+Warning: Class QPageSetupDialog_Native: no Python mapping for method (reserved word) exec
+Warning: Class Edges: no Python mapping for method (reserved word) and
+Warning: Class Edges: no Python mapping for method (reserved word) and
+Warning: Class Edges: no Python mapping for method (reserved word) not
+Warning: Class Edges: no Python mapping for method (reserved word) not
+Warning: Class Edges: no Python mapping for method (reserved word) or
+Warning: Class Edges: no Python mapping for method (reserved word) in
+Warning: Class Region: no Python mapping for method (reserved word) and
+Warning: Class Region: no Python mapping for method (reserved word) not
+Warning: Class Region: no Python mapping for method (reserved word) or
+Warning: Class Region: no Python mapping for method (reserved word) in
+Warning: Class Region: no Python mapping for method (reserved word) break
+Warning: Class QCoreApplication_Native: no Python mapping for method (reserved word) exec
+Warning: Class QEventLoop_Native: no Python mapping for method (reserved word) exec
+Warning: Class QThread: no Python mapping for method (reserved word) exec
+Warning: Class QGuiApplication_Native: no Python mapping for method (reserved word) exec
+Warning: Class QTextDocument_Native: no Python mapping for method (reserved word) print
+Warning: Class QWindow_Native: no Python mapping for method (reserved word) raise
+Warning: Class QApplication_Native: no Python mapping for method (reserved word) exec
+Warning: Class QWidget_Native: no Python mapping for method (reserved word) raise
+Warning: Class QSqlQuery: no Python mapping for method (reserved word) exec
+Warning: Class QSqlQuery: no Python mapping for method (reserved word) exec
+Warning: Class QPrintPreviewWidget_Native: no Python mapping for method (reserved word) print
+Warning: Class Application: no Python mapping for method (reserved word) exec
+Warning: Class QDialog_Native: no Python mapping for method (reserved word) exec
+Warning: Class QDialog: no Python mapping for method (reserved word) exec
+Warning: Class QErrorMessage: no Python mapping for method (reserved word) exec
+Warning: Class QFileDialog: no Python mapping for method (reserved word) exec
+Warning: Class QFontDialog: no Python mapping for method (reserved word) exec
+Warning: Class QInputDialog: no Python mapping for method (reserved word) exec
+Warning: Class QLineEdit_Native: no Python mapping for method (reserved word) del
+Warning: Class QMenu_Native: no Python mapping for method (reserved word) exec
+Warning: Class QMenu_Native: no Python mapping for method (reserved word) exec
+Warning: Class QMenu_Native: no Python mapping for method (reserved word) exec
+Warning: Class QMessageBox: no Python mapping for method (reserved word) exec
+Warning: Class QProgressDialog: no Python mapping for method (reserved word) exec
+Warning: Class QWizard: no Python mapping for method (reserved word) exec
+Warning: Class BrowserDialog: no Python mapping for method (reserved word) exec
+Warning: Class QAbstractPrintDialog_Native: no Python mapping for method (reserved word) exec
+Warning: Class QAbstractPrintDialog: no Python mapping for method (reserved word) exec
+Warning: Class QPrintDialog_Native: no Python mapping for method (reserved word) exec
+Warning: Class QPrintDialog: no Python mapping for method (reserved word) exec
+Warning: Class QPrintPreviewDialog: no Python mapping for method (reserved word) exec
+Warning: Class QColorDialog: no Python mapping for method (reserved word) exec
+Warning: Class QPlainTextEdit_Native: no Python mapping for method (reserved word) print
+Warning: Class QTextEdit_Native: no Python mapping for method (reserved word) print
+Scanning for db plugins: /Applications/klayout.app/Contents/Frameworks/db_plugins
+Loading plugin: /Applications/klayout.app/Contents/Frameworks/db_plugins/libcif.0.dylib
+Loading plugin: /Applications/klayout.app/Contents/Frameworks/db_plugins/libdxf.0.dylib
+Loading plugin: /Applications/klayout.app/Contents/Frameworks/db_plugins/libgds2.0.dylib
+Loading plugin: /Applications/klayout.app/Contents/Frameworks/db_plugins/liblefdef.0.dylib
+Loading plugin: /Applications/klayout.app/Contents/Frameworks/db_plugins/liblstream.0.dylib
+Loading plugin: /Applications/klayout.app/Contents/Frameworks/db_plugins/libmag.0.dylib
+Loading plugin: /Applications/klayout.app/Contents/Frameworks/db_plugins/libmaly.0.dylib
+Loading plugin: /Applications/klayout.app/Contents/Frameworks/db_plugins/libnet_tracer.0.dylib
+Loading plugin: /Applications/klayout.app/Contents/Frameworks/db_plugins/liboasis.0.dylib
+Loading plugin: /Applications/klayout.app/Contents/Frameworks/db_plugins/libpcb.0.dylib
+Scanning /Users/taha.ibrah/.klayout/salt for packages
+Scanning /Applications/klayout.app/Contents/MacOS/salt for packages
+Scanning macro path :/built-in-macros (readonly=true)
+Loading macro from :/built-in-macros/_d25_engine.rb
+Loading macro from :/built-in-macros/_drc_complex_ops.rb
+Loading macro from :/built-in-macros/_drc_cop_integration.rb
+Loading macro from :/built-in-macros/_drc_engine.rb
+Loading macro from :/built-in-macros/_drc_layer.rb
+Loading macro from :/built-in-macros/_drc_netter.rb
+Loading macro from :/built-in-macros/_drc_patch.rb
+Loading macro from :/built-in-macros/_drc_source.rb
+Loading macro from :/built-in-macros/_drc_tags.rb
+Loading macro from :/built-in-macros/_lvs_engine.rb
+Loading macro from :/built-in-macros/_lvs_netter.rb
+Loading macro from :/built-in-macros/d25_install.lym
+Loading macro from :/built-in-macros/d25_interpreters.lym
+Loading macro from :/built-in-macros/drc_install.lym
+Loading macro from :/built-in-macros/drc_interpreters.lym
+Loading macro from :/built-in-macros/lvs_install.lym
+Loading macro from :/built-in-macros/lvs_interpreters.lym
+Loading macro from :/built-in-macros/pcell_declaration_helper.lym
+Loading macro from :/built-in-macros/qobject_helper.lym
+Scanning macro path :/built-in-pymacros (readonly=true)
+Loading macro from :/built-in-pymacros/pcell_declaration_helper.lym
+Loading macro from :/built-in-pymacros/qt_helper.lym
+Running macro :/built-in-macros/_drc_complex_ops.rb
+Running macro :/built-in-macros/_drc_cop_integration.rb
+Running macro :/built-in-macros/_drc_engine.rb
+Running macro :/built-in-macros/_drc_layer.rb
+Running macro :/built-in-macros/_drc_netter.rb
+Running macro :/built-in-macros/_drc_patch.rb
+Running macro :/built-in-macros/_drc_source.rb
+Running macro :/built-in-macros/_drc_tags.rb
+Running macro :/built-in-macros/_lvs_engine.rb
+Running macro :/built-in-macros/_lvs_netter.rb
+Running macro :/built-in-macros/d25_interpreters.lym
+Loading macro from :/d25-templates/d25.lym
+Running macro :/built-in-macros/drc_interpreters.lym
+Loading macro from :/drc-templates/drc.lym
+Running macro :/built-in-macros/lvs_interpreters.lym
+Loading macro from :/lvs-templates/lvs.lym
+Running macro :/built-in-macros/pcell_declaration_helper.lym
+Running macro :/built-in-macros/qobject_helper.lym
+Running macro :/built-in-pymacros/pcell_declaration_helper.lym
+Running macro :/built-in-pymacros/qt_helper.lym
+Running macro :/built-in-macros/_d25_engine.rb
+Scanning macro path :/built-in-macros (readonly=true)
+Loading macro from :/built-in-macros/_d25_engine.rb
+Loading macro from :/built-in-macros/_drc_complex_ops.rb
+Loading macro from :/built-in-macros/_drc_cop_integration.rb
+Loading macro from :/built-in-macros/_drc_engine.rb
+Loading macro from :/built-in-macros/_drc_layer.rb
+Loading macro from :/built-in-macros/_drc_netter.rb
+Loading macro from :/built-in-macros/_drc_patch.rb
+Loading macro from :/built-in-macros/_drc_source.rb
+Loading macro from :/built-in-macros/_drc_tags.rb
+Loading macro from :/built-in-macros/_lvs_engine.rb
+Loading macro from :/built-in-macros/_lvs_netter.rb
+Loading macro from :/built-in-macros/d25_install.lym
+Loading macro from :/built-in-macros/d25_interpreters.lym
+Loading macro from :/built-in-macros/drc_install.lym
+Loading macro from :/built-in-macros/drc_interpreters.lym
+Loading macro from :/built-in-macros/lvs_install.lym
+Loading macro from :/built-in-macros/lvs_interpreters.lym
+Loading macro from :/built-in-macros/pcell_declaration_helper.lym
+Loading macro from :/built-in-macros/qobject_helper.lym
+Scanning macro path :/built-in-pymacros (readonly=true)
+Loading macro from :/built-in-pymacros/pcell_declaration_helper.lym
+Loading macro from :/built-in-pymacros/qt_helper.lym
+Running macro :/built-in-macros/_drc_complex_ops.rb
+Running macro :/built-in-macros/_drc_cop_integration.rb
+Running macro :/built-in-macros/_drc_engine.rb
+Running macro :/built-in-macros/_drc_layer.rb
+Running macro :/built-in-macros/_drc_netter.rb
+Running macro :/built-in-macros/_drc_patch.rb
+Running macro :/built-in-macros/_drc_source.rb
+Running macro :/built-in-macros/_drc_tags.rb
+Running macro :/built-in-macros/_lvs_engine.rb
+Running macro :/built-in-macros/_lvs_netter.rb
+Running macro :/built-in-macros/d25_interpreters.lym
+Loading macro from :/d25-templates/d25.lym
+Running macro :/built-in-macros/drc_interpreters.lym
+Loading macro from :/drc-templates/drc.lym
+Running macro :/built-in-macros/lvs_interpreters.lym
+Loading macro from :/lvs-templates/lvs.lym
+Running macro :/built-in-macros/pcell_declaration_helper.lym
+Running macro :/built-in-macros/qobject_helper.lym
+Running macro :/built-in-pymacros/pcell_declaration_helper.lym
+Running macro :/built-in-pymacros/qt_helper.lym
+Running macro :/built-in-macros/_d25_engine.rb
+Scanning macro path :/built-in-macros (readonly=true)
+Scanning macro path :/built-in-pymacros (readonly=true)
+Initializing plugins:
+  laybasic::MouseTrackerPlugin [-1000]
+  laybasic::ZoomServicePlugin [-990]
+  laybasic::SelectionServicePlugin [-980]
+  laybasic::MoveServicePlugin [-970]
+  MainWindowPlugin [-100]
+  LayoutViewPlugin [-10]
+  LayerControlPanelPlugin [-9]
+  HierarchyControlPanelPlugin [-8]
+  LibraryViewPlugin [-7]
+  BookmarksViewPlugin [-7]
+  NavigatorPlugin [-1]
+  SaltController [100]
+  TechnologyController [110]
+  MacroController [120]
+  LibraryController [150]
+Synchronize library files
+  FontController [160]
+  MainPlugin [1000]
+  db::GerberImportPlugin [1200]
+  lay::StreamImportPlugin [1300]
+  db::LEFDEFImportPlugin [1400]
+  MacroEditor [1500]
+  LayoutViewBasicConfig [1990]
+  LayoutViewConfig [2000]
+  lay::GridNetPlugin [2010]
+  lay::XORPlugin [3000]
+  ant::Plugin [3000]
+  lay::DiffPlugin [3001]
+  lay::DensityMapPlugin [3002]
+  lay::BooleanOperationsPlugin [3010]
+  lay::D25Plugin [3100]
+  edt::MainService [4000]
+  img::Plugin [4000]
+  edt::Service(Polygons) [4010]
+  edt::Service(Boxes) [4011]
+  edt::Service(Texts) [4012]
+  edt::Service(Paths) [4013]
+  edt::Service(Points) [4014]
+  edt::Service(CellInstances) [4020]
+  edt::PartialService [4030]
+  edt::MoveTrackerService [4100]
+  OASISWriter [10000]
+  OASISReader [10000]
+  MALYReader [10000]
+  MAGWriter [10000]
+  MAGReader [10000]
+  LStreamReader [10000]
+  GDS2Writer [10000]
+  GDS2Reader [10000]
+  DXFWriter [10000]
+  DXFReader [10000]
+  CommonReader [10000]
+  CIFWriter [10000]
+  CIFReader [10000]
+  BrowseShapesPlugin [10000]
+  LEFDEFReader [10001]
+  GDS2TextWriter [10001]
+  LStreamWriter [10002]
+  BrowseInstancesPlugin [11000]
+  MarkerBrowserPlugin [12000]
+  NetlistBrowserPlugin [12100]
+  NetTracerPlugin [13000]
+  SearchReplacePlugin [20000]
+  FillDialogPlugin [20000]
+  ClipDialogPlugin [20000]
+KLayout path:
+  /Users/taha.ibrah/.klayout
+  /Applications/klayout.app/Contents/MacOS
+Config file to write: 
+Config files to read:
+Variable definition: input='/Users/taha.ibrah/Downloads/noc-router-mesh/rtl_gds/build/openroad/noc_mesh_finished.gds'
+Variable definition: top_cell='noc_mesh'
+Variable definition: schematic='/Users/taha.ibrah/Downloads/noc-router-mesh/rtl_gds/build/lvs/noc_mesh_reference.spice'
+Variable definition: report='/Users/taha.ibrah/Downloads/noc-router-mesh/rtl_gds/reports/drc_lvs/noc_mesh_grouped.lvsdb'
+Variable definition: target_netlist='/Users/taha.ibrah/Downloads/noc-router-mesh/rtl_gds/reports/drc_lvs/noc_mesh_grouped_extracted.cir'
+Variable definition: run_mode='deep'
+Variable definition: thr='4'
+Variable definition: convert_subckts='true'
+Variable definition: scale='true'
+Variable definition: lvs_sub='VSS'
+Variable definition: schematic_simplify='true'
+Variable definition: noc_cache='/Users/taha.ibrah/Downloads/noc-router-mesh/rtl_gds/build/lvs/noc_mesh_connectivity.l2n'
+Variable definition: noc_key='5fbcd231a79d886ac6d4ac6d48f2ca87c50a3efd2e1fa3ad42633bbd1cf65f5b'
+Variable definition: noc_resume='true'
+Running macro :/built-in-macros/d25_install.lym
+Running macro :/built-in-macros/drc_install.lym
+Running macro :/built-in-macros/lvs_install.lym
+Synchronize library files
+Resetting annotation templates
+Run macro '/Users/taha.ibrah/Downloads/noc-router-mesh/rtl_gds/lvs/noc_mesh_lvs.lylvs'
+Loading macro from /Users/taha.ibrah/Downloads/noc-router-mesh/rtl_gds/lvs/noc_mesh_lvs.lylvs
+Running macro /Users/taha.ibrah/Downloads/noc-router-mesh/rtl_gds/lvs/noc_mesh_lvs.lylvs
+Running /Users/taha.ibrah/Downloads/noc-router-mesh/rtl_gds/lvs/noc_mesh_lvs.lylvs
+2026-11-08 19:15:27 -0600: Starting running SKY130 Klayout LVS runset on /Users/taha.ibrah/Downloads/noc-router-mesh/rtl_gds/build/openroad/noc_mesh_finished.gds with top cell noc_mesh
+Reading /Users/taha.ibrah/Downloads/noc-router-mesh/rtl_gds/build/openroad/noc_mesh_finished.gds ..
+Reading GDS2 file ..
+.. 137 MB
+2026-11-08 19:15:28 -0600: Number of threads: 4
+2026-11-08 19:15:28 -0600: Final report: /Users/taha.ibrah/Downloads/noc-router-mesh/rtl_gds/reports/drc_lvs/noc_mesh_grouped.lvsdb
+2026-11-08 19:15:28 -0600: Substrate name: VSS
+2026-11-08 19:15:28 -0600: Convert subcircuits: true
+2026-11-08 19:15:28 -0600: device_scaling: true
+2026-11-08 19:15:28 -0600: Extracted netlist with net names: true
+2026-11-08 19:15:28 -0600: Extracted netlist with comments in details: false
+2026-11-08 19:15:28 -0600: Extracted netlist file: /Users/taha.ibrah/Downloads/noc-router-mesh/rtl_gds/reports/drc_lvs/noc_mesh_grouped_extracted.cir
+2026-11-08 19:15:28 -0600: Verbose mode: false
+2026-11-08 19:15:28 -0600: deep mode is enabled.
+Reading netlist: /Users/taha.ibrah/Downloads/noc-router-mesh/rtl_gds/build/lvs/noc_mesh_reference.spice ..
+2026-11-08 19:15:31 -0600: Netlist file: /Users/taha.ibrah/Downloads/noc-router-mesh/rtl_gds/build/lvs/noc_mesh_reference.spice
+2026-11-08 19:15:31 -0600: Read in polygons from layers.
+"input" in: sky130.lvs:928
+"input" in: sky130.lvs:929
+"input" in: sky130.lvs:930
+"input" in: sky130.lvs:931
+"input" in: sky130.lvs:932
+"input" in: sky130.lvs:933
+"input" in: sky130.lvs:934
+"input" in: sky130.lvs:935
+"input" in: sky130.lvs:936
+"polygons" in: sky130.lvs:939
+"polygons" in: sky130.lvs:940
+"polygons" in: sky130.lvs:941
+"polygons" in: sky130.lvs:942
+"polygons" in: sky130.lvs:943
+"polygons" in: sky130.lvs:944
+"polygons" in: sky130.lvs:945
+"polygons" in: sky130.lvs:946
+"polygons" in: sky130.lvs:947
+"polygons" in: sky130.lvs:948
+"polygons" in: sky130.lvs:949
+"polygons" in: sky130.lvs:950
+"polygons" in: sky130.lvs:951
+"polygons" in: sky130.lvs:952
+"polygons" in: sky130.lvs:953
+"polygons" in: sky130.lvs:954
+"polygons" in: sky130.lvs:955
+"polygons" in: sky130.lvs:956
+"polygons" in: sky130.lvs:957
+"polygons" in: sky130.lvs:958
+"polygons" in: sky130.lvs:959
+"polygons" in: sky130.lvs:960
+"polygons" in: sky130.lvs:961
+"polygons" in: sky130.lvs:962
+"polygons" in: sky130.lvs:963
+"polygons" in: sky130.lvs:964
+"polygons" in: sky130.lvs:965
+"polygons" in: sky130.lvs:966
+"polygons" in: sky130.lvs:967
+"polygons" in: sky130.lvs:968
+"polygons" in: sky130.lvs:969
+"polygons" in: sky130.lvs:970
+"polygons" in: sky130.lvs:971
+"polygons" in: sky130.lvs:972
+"polygons" in: sky130.lvs:973
+"polygons" in: sky130.lvs:974
+"polygons" in: sky130.lvs:975
+"polygons" in: sky130.lvs:976
+"polygons" in: sky130.lvs:977
+"polygons" in: sky130.lvs:978
+"polygons" in: sky130.lvs:979
+"polygons" in: sky130.lvs:980
+"polygons" in: sky130.lvs:981
+"polygons" in: sky130.lvs:982
+"polygons" in: sky130.lvs:983
+"polygons" in: sky130.lvs:984
+"polygons" in: sky130.lvs:985
+"polygons" in: sky130.lvs:986
+"polygons" in: sky130.lvs:987
+"polygons" in: sky130.lvs:988
+"polygons" in: sky130.lvs:989
+"polygons" in: sky130.lvs:990
+"polygons" in: sky130.lvs:991
+"polygons" in: sky130.lvs:992
+"polygons" in: sky130.lvs:993
+"polygons" in: sky130.lvs:994
+"polygons" in: sky130.lvs:995
+"polygons" in: sky130.lvs:996
+"polygons" in: sky130.lvs:997
+"polygons" in: sky130.lvs:998
+"polygons" in: sky130.lvs:999
+"polygons" in: sky130.lvs:1000
+"polygons" in: sky130.lvs:1001
+"polygons" in: sky130.lvs:1002
+"polygons" in: sky130.lvs:1003
+"polygons" in: sky130.lvs:1004
+"polygons" in: sky130.lvs:1005
+"polygons" in: sky130.lvs:1006
+"polygons" in: sky130.lvs:1007
+"polygons" in: sky130.lvs:1008
+"polygons" in: sky130.lvs:1009
+"polygons" in: sky130.lvs:1010
+"polygons" in: sky130.lvs:1011
+"polygons" in: sky130.lvs:1012
+"polygons" in: sky130.lvs:1013
+"polygons" in: sky130.lvs:1014
+"polygons" in: sky130.lvs:1015
+"polygons" in: sky130.lvs:1016
+"polygons" in: sky130.lvs:1017
+"polygons" in: sky130.lvs:1018
+"polygons" in: sky130.lvs:1019
+"polygons" in: sky130.lvs:1020
+"polygons" in: sky130.lvs:1021
+"polygons" in: sky130.lvs:1022
+"polygons" in: sky130.lvs:1023
+"polygons" in: sky130.lvs:1024
+"polygons" in: sky130.lvs:1025
+"polygons" in: sky130.lvs:1026
+"polygons" in: sky130.lvs:1027
+"polygons" in: sky130.lvs:1028
+"polygons" in: sky130.lvs:1029
+"polygons" in: sky130.lvs:1030
+"polygons" in: sky130.lvs:1031
+"polygons" in: sky130.lvs:1032
+"polygons" in: sky130.lvs:1033
+"polygons" in: sky130.lvs:1034
+"polygons" in: sky130.lvs:1035
+"polygons" in: sky130.lvs:1036
+"polygons" in: sky130.lvs:1037
+"polygons" in: sky130.lvs:1038
+"polygons" in: sky130.lvs:1039
+"polygons" in: sky130.lvs:1040
+"polygons" in: sky130.lvs:1041
+"polygons" in: sky130.lvs:1042
+"polygons" in: sky130.lvs:1043
+"polygons" in: sky130.lvs:1044
+"polygons" in: sky130.lvs:1045
+"polygons" in: sky130.lvs:1046
+"polygons" in: sky130.lvs:1047
+"polygons" in: sky130.lvs:1048
+"polygons" in: sky130.lvs:1049
+"polygons" in: sky130.lvs:1050
+"polygons" in: sky130.lvs:1051
+"polygons" in: sky130.lvs:1052
+"polygons" in: sky130.lvs:1053
+"polygons" in: sky130.lvs:1054
+"polygons" in: sky130.lvs:1055
+"polygons" in: sky130.lvs:1056
+"polygons" in: sky130.lvs:1057
+2026-11-08 19:15:34 -0600: Read in labels from layers.
+"labels" in: sky130.lvs:1062
+"labels" in: sky130.lvs:1063
+"labels" in: sky130.lvs:1064
+"labels" in: sky130.lvs:1065
+"labels" in: sky130.lvs:1066
+"labels" in: sky130.lvs:1067
+"labels" in: sky130.lvs:1068
+"labels" in: sky130.lvs:1069
+"labels" in: sky130.lvs:1070
+"labels" in: sky130.lvs:1071
+"labels" in: sky130.lvs:1072
+"labels" in: sky130.lvs:1073
+"labels" in: sky130.lvs:1074
+"labels" in: sky130.lvs:1075
+"labels" in: sky130.lvs:1076
+"labels" in: sky130.lvs:1077
+"labels" in: sky130.lvs:1078
+2026-11-08 19:15:35 -0600: Evaluate switches start
+2026-11-08 19:15:35 -0600: SCH_SIMPLE enabled  true
+2026-11-08 19:15:35 -0600: NET_ONLY enabled  false
+2026-11-08 19:15:35 -0600: TOP_LVL_PINS enabled  false
+2026-11-08 19:15:35 -0600: COMBINE enabled  false
+2026-11-08 19:15:35 -0600: PURGE enabled  false
+2026-11-08 19:15:35 -0600: PURGE_NETS enabled  false
+2026-11-08 19:15:35 -0600: SIMPLIFY enabled  true
+2026-11-08 19:15:35 -0600: Evaluate switches end.
+2026-11-08 19:15:35 -0600: Starting SKY130 LVS comparison section
+[NoC LVS] BEGIN Load verified connectivity checkpoint at 2026-11-08 19:15:35 -0600
+Reading L2N database ..
+.. 1773k lines
+.. 2155k lines
+.. 2556k lines
+.. 2960k lines
+.. 3349k lines
+.. 3743k lines
+.. 4112k lines
+.. 4468k lines
+.. 4889k lines
+.. 5307k lines
+.. 5731k lines
+.. 6439k lines
+.. 6743k lines
+.. 7285k lines
+[NoC LVS] END Load verified connectivity checkpoint in 5.30 s
+[NoC LVS] BEGIN Create physical top ports at 2026-11-08 19:15:40 -0600
+[NoC LVS] END Create physical top ports in 0.14 s
+[NoC LVS] BEGIN Remove passive cells before flattening at 2026-11-08 19:15:41 -0600
+[NoC LVS] END Remove passive cells before flattening in 3.04 s
+[NoC LVS] BEGIN Hierarchy alignment at 2026-11-08 19:15:44 -0600
+Flatten layout cell (no schematic): __noc_lvs_grp_00040
+Flatten layout cell (no schematic): __noc_lvs_grp_00157
+Flatten layout cell (no schematic): __noc_lvs_grp_00158
+Flatten layout cell (no schematic): __noc_lvs_grp_00333
+Flatten layout cell (no schematic): __noc_lvs_grp_00334
+Flatten layout cell (no schematic): __noc_lvs_grp_00532
+Flatten layout cell (no schematic): __noc_lvs_grp_00533
+Flatten layout cell (no schematic): __noc_lvs_grp_00753
+Flatten layout cell (no schematic): __noc_lvs_grp_00879
+Flatten layout cell (no schematic): __noc_lvs_grp_00883
+Flatten layout cell (no schematic): __noc_lvs_grp_00899
+Flatten layout cell (no schematic): __noc_lvs_grp_00903
+Flatten layout cell (no schematic): __noc_lvs_grp_00918
+Flatten layout cell (no schematic): __noc_lvs_grp_00921
+Flatten layout cell (no schematic): __noc_lvs_grp_00936
+Flatten layout cell (no schematic): __noc_lvs_grp_00940
+Flatten layout cell (no schematic): __noc_lvs_grp_00955
+Flatten layout cell (no schematic): __noc_lvs_grp_00959
+Flatten layout cell (no schematic): __noc_lvs_grp_00974
+Flatten layout cell (no schematic): __noc_lvs_grp_00975
+Flatten layout cell (no schematic): __noc_lvs_grp_00978
+Flatten layout cell (no schematic): __noc_lvs_grp_01001
+Flatten layout cell (no schematic): __noc_lvs_grp_01026
+Flatten layout cell (no schematic): __noc_lvs_grp_01027
+Flatten layout cell (no schematic): __noc_lvs_grp_01046
+Flatten layout cell (no schematic): __noc_lvs_grp_01047
+Flatten layout cell (no schematic): __noc_lvs_grp_01067
+Flatten layout cell (no schematic): __noc_lvs_grp_01068
+Flatten layout cell (no schematic): __noc_lvs_grp_01090
+Flatten layout cell (no schematic): __noc_lvs_grp_01091
+Flatten layout cell (no schematic): __noc_lvs_grp_01104
+Flatten layout cell (no schematic): __noc_lvs_grp_01209
+Flatten layout cell (no schematic): __noc_lvs_grp_01210
+Flatten layout cell (no schematic): __noc_lvs_grp_01434
+Flatten layout cell (no schematic): __noc_lvs_grp_01435
+Flatten layout cell (no schematic): __noc_lvs_grp_01652
+Flatten layout cell (no schematic): __noc_lvs_grp_01653
+Flatten layout cell (no schematic): __noc_lvs_grp_01864
+Flatten layout cell (no schematic): __noc_lvs_grp_01865
+Flatten layout cell (no schematic): __noc_lvs_grp_02058
+Flatten layout cell (no schematic): __noc_lvs_grp_02059
+Flatten layout cell (no schematic): __noc_lvs_grp_02165
+Flatten layout cell (no schematic): __noc_lvs_grp_02166
+Flatten layout cell (no schematic): __noc_lvs_grp_01268
+Flatten layout cell (no schematic): __noc_lvs_grp_01269
+Flatten layout cell (no schematic): __noc_lvs_grp_01270
+Flatten layout cell (no schematic): __noc_lvs_grp_01499
+Flatten layout cell (no schematic): __noc_lvs_grp_01500
+Flatten layout cell (no schematic): __noc_lvs_grp_01672
+Flatten layout cell (no schematic): __noc_lvs_grp_01675
+Flatten layout cell (no schematic): __noc_lvs_grp_01676
+Flatten layout cell (no schematic): __noc_lvs_grp_01694
+Flatten layout cell (no schematic): __noc_lvs_grp_01697
+Flatten layout cell (no schematic): __noc_lvs_grp_01698
+Flatten layout cell (no schematic): __noc_lvs_grp_01699
+Flatten layout cell (no schematic): __noc_lvs_grp_01714
+Flatten layout cell (no schematic): __noc_lvs_grp_01715
+Flatten layout cell (no schematic): __noc_lvs_grp_01718
+Flatten layout cell (no schematic): __noc_lvs_grp_01719
+Flatten layout cell (no schematic): __noc_lvs_grp_01733
+Flatten layout cell (no schematic): __noc_lvs_grp_01734
+Flatten layout cell (no schematic): __noc_lvs_grp_01754
+Flatten layout cell (no schematic): __noc_lvs_grp_01755
+Flatten layout cell (no schematic): __noc_lvs_grp_01766
+Flatten layout cell (no schematic): __noc_lvs_grp_01767
+Flatten layout cell (no schematic): __noc_lvs_grp_01923
+Flatten layout cell (no schematic): __noc_lvs_grp_01924
+Flatten layout cell (no schematic): __noc_lvs_grp_02103
+Flatten layout cell (no schematic): __noc_lvs_grp_02186
+Flatten layout cell (no schematic): __noc_lvs_grp_01941
+Flatten layout cell (no schematic): __noc_lvs_grp_01942
+Flatten layout cell (no schematic): __noc_lvs_grp_01943
+Flatten layout cell (no schematic): __noc_lvs_grp_01944
+Flatten layout cell (no schematic): __noc_lvs_grp_01945
+Flatten layout cell (no schematic): __noc_lvs_grp_01946
+Flatten layout cell (no schematic): __noc_lvs_grp_01959
+Flatten layout cell (no schematic): __noc_lvs_grp_01960
+Flatten layout cell (no schematic): __noc_lvs_grp_01961
+Flatten layout cell (no schematic): __noc_lvs_grp_01962
+Flatten layout cell (no schematic): __noc_lvs_grp_01963
+Flatten layout cell (no schematic): __noc_lvs_grp_01964
+Flatten layout cell (no schematic): __noc_lvs_grp_01968
+Flatten layout cell (no schematic): __noc_lvs_grp_01969
+Flatten layout cell (no schematic): __noc_lvs_grp_01970
+Flatten layout cell (no schematic): __noc_lvs_grp_02110
+Flatten layout cell (no schematic): __noc_lvs_grp_02111
+Flatten layout cell (no schematic): __noc_lvs_grp_02112
+Flatten layout cell (no schematic): __noc_lvs_grp_02113
+Flatten layout cell (no schematic): __noc_lvs_grp_02117
+Flatten layout cell (no schematic): __noc_lvs_grp_02120
+Flatten layout cell (no schematic): __noc_lvs_grp_02121
+Flatten layout cell (no schematic): __noc_lvs_grp_02122
+Flatten layout cell (no schematic): __noc_lvs_grp_02189
+Flatten layout cell (no schematic): __noc_lvs_grp_02190
+Flatten layout cell (no schematic): __noc_lvs_grp_02191
+Flatten layout cell (no schematic): __noc_lvs_grp_02192
+Flatten layout cell (no schematic): __noc_lvs_grp_02193
+Flatten layout cell (no schematic): __noc_lvs_grp_02194
+Flatten layout cell (no schematic): __noc_lvs_grp_02195
+Flatten layout cell (no schematic): __noc_lvs_grp_02197
+Flatten layout cell (no schematic): __noc_lvs_grp_02198
+Flatten layout cell (no schematic): __noc_lvs_grp_01555
+Flatten layout cell (no schematic): __noc_lvs_grp_01556
+Flatten layout cell (no schematic): __noc_lvs_grp_01756
+Flatten layout cell (no schematic): __noc_lvs_grp_01757
+Flatten layout cell (no schematic): __noc_lvs_grp_01758
+Flatten layout cell (no schematic): __noc_lvs_grp_01317
+Flatten layout cell (no schematic): __noc_lvs_grp_01318
+Flatten layout cell (no schematic): __noc_lvs_grp_01319
+Flatten layout cell (no schematic): __noc_lvs_grp_01320
+Flatten layout cell (no schematic): __noc_lvs_grp_01321
+Flatten layout cell (no schematic): __noc_lvs_grp_01322
+Flatten layout cell (no schematic): __noc_lvs_grp_01517
+Flatten layout cell (no schematic): __noc_lvs_grp_01518
+Flatten layout cell (no schematic): __noc_lvs_grp_01519
+Flatten layout cell (no schematic): __noc_lvs_grp_01520
+Flatten layout cell (no schematic): __noc_lvs_grp_01521
+Flatten layout cell (no schematic): __noc_lvs_grp_01540
+Flatten layout cell (no schematic): __noc_lvs_grp_01541
+Flatten layout cell (no schematic): __noc_lvs_grp_01542
+Flatten layout cell (no schematic): __noc_lvs_grp_01543
+Flatten layout cell (no schematic): __noc_lvs_grp_01544
+Flatten layout cell (no schematic): __noc_lvs_grp_01545
+Flatten layout cell (no schematic): __noc_lvs_grp_01768
+Flatten layout cell (no schematic): __noc_lvs_grp_01557
+Flatten layout cell (no schematic): __noc_lvs_grp_01332
+Flatten layout cell (no schematic): __noc_lvs_grp_01333
+Flatten layout cell (no schematic): __noc_lvs_grp_01334
+Flatten layout cell (no schematic): __noc_lvs_grp_01291
+Flatten layout cell (no schematic): __noc_lvs_grp_01292
+Flatten layout cell (no schematic): __noc_lvs_grp_01293
+Flatten layout cell (no schematic): __noc_lvs_grp_01294
+Flatten layout cell (no schematic): __noc_lvs_grp_01295
+Flatten layout cell (no schematic): __noc_lvs_grp_01296
+Flatten layout cell (no schematic): __noc_lvs_grp_01759
+Flatten layout cell (no schematic): __noc_lvs_grp_01735
+Flatten layout cell (no schematic): __noc_lvs_grp_01736
+Flatten layout cell (no schematic): __noc_lvs_grp_01737
+Flatten layout cell (no schematic): __noc_lvs_grp_01480
+Flatten layout cell (no schematic): __noc_lvs_grp_01481
+Flatten layout cell (no schematic): __noc_lvs_grp_01482
+Flatten layout cell (no schematic): __noc_lvs_grp_01483
+Flatten layout cell (no schematic): __noc_lvs_grp_01484
+Flatten layout cell (no schematic): __noc_lvs_grp_01485
+Flatten layout cell (no schematic): __noc_lvs_grp_01250
+Flatten layout cell (no schematic): __noc_lvs_grp_01498
+Flatten layout cell (no schematic): __noc_lvs_grp_01251
+Flatten layout cell (no schematic): __noc_lvs_grp_01252
+Flatten layout cell (no schematic): __noc_lvs_grp_01501
+Flatten layout cell (no schematic): __noc_lvs_grp_01502
+Flatten layout cell (no schematic): __noc_lvs_grp_01253
+Flatten layout cell (no schematic): __noc_lvs_grp_01254
+Flatten layout cell (no schematic): __noc_lvs_grp_01454
+Flatten layout cell (no schematic): __noc_lvs_grp_01455
+Flatten layout cell (no schematic): __noc_lvs_grp_01456
+Flatten layout cell (no schematic): __noc_lvs_grp_01457
+Flatten layout cell (no schematic): __noc_lvs_grp_01458
+Flatten layout cell (no schematic): __noc_lvs_grp_01695
+Flatten layout cell (no schematic): __noc_lvs_grp_01696
+Flatten layout cell (no schematic): __noc_lvs_grp_01717
+Flatten layout cell (no schematic): __noc_lvs_grp_01716
+Flatten layout cell (no schematic): __noc_lvs_grp_01271
+Flatten layout cell (no schematic): __noc_lvs_grp_01272
+Flatten layout cell (no schematic): __noc_lvs_grp_01503
+Flatten layout cell (no schematic): __noc_lvs_grp_01234
+Flatten layout cell (no schematic): __noc_lvs_grp_01235
+Flatten layout cell (no schematic): __noc_lvs_grp_01255
+Flatten layout cell (no schematic): __noc_lvs_grp_01230
+Flatten layout cell (no schematic): __noc_lvs_grp_01231
+Flatten layout cell (no schematic): __noc_lvs_grp_01232
+Flatten layout cell (no schematic): __noc_lvs_grp_01233
+Flatten layout cell (no schematic): __noc_lvs_grp_01673
+Flatten layout cell (no schematic): __noc_lvs_grp_01674
+Flatten layout cell (no schematic): __noc_lvs_grp_01904
+Flatten layout cell (no schematic): __noc_lvs_grp_01905
+Flatten layout cell (no schematic): __noc_lvs_grp_01906
+Flatten layout cell (no schematic): __noc_lvs_grp_01907
+Flatten layout cell (no schematic): __noc_lvs_grp_02078
+Flatten layout cell (no schematic): __noc_lvs_grp_02079
+Flatten layout cell (no schematic): __noc_lvs_grp_02080
+Flatten layout cell (no schematic): __noc_lvs_grp_02081
+Flatten layout cell (no schematic): __noc_lvs_grp_02082
+Flatten layout cell (no schematic): __noc_lvs_grp_02083
+Flatten layout cell (no schematic): __noc_lvs_grp_02094
+Flatten layout cell (no schematic): __noc_lvs_grp_02095
+Flatten layout cell (no schematic): __noc_lvs_grp_02096
+Flatten layout cell (no schematic): __noc_lvs_grp_02097
+Flatten layout cell (no schematic): __noc_lvs_grp_02098
+Flatten layout cell (no schematic): __noc_lvs_grp_02104
+Flatten layout cell (no schematic): __noc_lvs_grp_02105
+Flatten layout cell (no schematic): __noc_lvs_grp_02106
+Flatten layout cell (no schematic): __noc_lvs_grp_02181
+Flatten layout cell (no schematic): __noc_lvs_grp_02182
+Flatten layout cell (no schematic): __noc_lvs_grp_02183
+Flatten layout cell (no schematic): __noc_lvs_grp_02187
+Flatten layout cell (no schematic): __noc_lvs_grp_02188
+Flatten layout cell (no schematic): __noc_lvs_grp_01925
+Flatten layout cell (no schematic): __noc_lvs_grp_01926
+Flatten layout cell (no schematic): __noc_lvs_grp_01927
+Flatten layout cell (no schematic): __noc_lvs_grp_01928
+Flatten layout cell (no schematic): __noc_lvs_grp_01888
+Flatten layout cell (no schematic): __noc_lvs_grp_01889
+Flatten layout cell (no schematic): __noc_lvs_grp_01890
+Flatten layout cell (no schematic): __noc_lvs_grp_01891
+Flatten layout cell (no schematic): __noc_lvs_grp_01892
+Flatten layout cell (no schematic): __noc_lvs_grp_01908
+Flatten layout cell (no schematic): __noc_lvs_grp_01887
+Flatten layout cell (no schematic): __noc_lvs_grp_02175
+Flatten layout cell (no schematic): __noc_lvs_grp_02176
+Flatten layout cell (no schematic): __noc_lvs_grp_02177
+Flatten layout cell (no schematic): __noc_lvs_grp_02184
+Flatten layout cell (no schematic): __noc_lvs_grp_00350
+Flatten layout cell (no schematic): __noc_lvs_grp_00351
+Flatten layout cell (no schematic): __noc_lvs_grp_00352
+Flatten layout cell (no schematic): __noc_lvs_grp_00353
+Flatten layout cell (no schematic): __noc_lvs_grp_00354
+Flatten layout cell (no schematic): __noc_lvs_grp_00369
+Flatten layout cell (no schematic): __noc_lvs_grp_00370
+Flatten layout cell (no schematic): __noc_lvs_grp_00371
+Flatten layout cell (no schematic): __noc_lvs_grp_00372
+Flatten layout cell (no schematic): __noc_lvs_grp_00373
+Flatten layout cell (no schematic): __noc_lvs_grp_00389
+Flatten layout cell (no schematic): __noc_lvs_grp_00390
+Flatten layout cell (no schematic): __noc_lvs_grp_00391
+Flatten layout cell (no schematic): __noc_lvs_grp_00392
+Flatten layout cell (no schematic): __noc_lvs_grp_00393
+Flatten layout cell (no schematic): __noc_lvs_grp_00406
+Flatten layout cell (no schematic): __noc_lvs_grp_00407
+Flatten layout cell (no schematic): __noc_lvs_grp_00408
+Flatten layout cell (no schematic): __noc_lvs_grp_00409
+Flatten layout cell (no schematic): __noc_lvs_grp_00410
+Flatten layout cell (no schematic): __noc_lvs_grp_00422
+Flatten layout cell (no schematic): __noc_lvs_grp_00423
+Flatten layout cell (no schematic): __noc_lvs_grp_00424
+Flatten layout cell (no schematic): __noc_lvs_grp_00425
+Flatten layout cell (no schematic): __noc_lvs_grp_00426
+Flatten layout cell (no schematic): __noc_lvs_grp_00431
+Flatten layout cell (no schematic): __noc_lvs_grp_00432
+Flatten layout cell (no schematic): __noc_lvs_grp_00433
+Flatten layout cell (no schematic): __noc_lvs_grp_00587
+Flatten layout cell (no schematic): __noc_lvs_grp_00588
+Flatten layout cell (no schematic): __noc_lvs_grp_00589
+Flatten layout cell (no schematic): __noc_lvs_grp_00815
+Flatten layout cell (no schematic): __noc_lvs_grp_00816
+Flatten layout cell (no schematic): __noc_lvs_grp_00067
+Flatten layout cell (no schematic): __noc_lvs_grp_00068
+Flatten layout cell (no schematic): __noc_lvs_grp_01048
+Flatten layout cell (no schematic): __noc_lvs_grp_00207
+Flatten layout cell (no schematic): __noc_lvs_grp_00208
+Flatten layout cell (no schematic): __noc_lvs_grp_00623
+Flatten layout cell (no schematic): __noc_lvs_grp_00624
+Flatten layout cell (no schematic): __noc_lvs_grp_00625
+Flatten layout cell (no schematic): __noc_lvs_grp_00626
+Flatten layout cell (no schematic): __noc_lvs_grp_00627
+Flatten layout cell (no schematic): __noc_lvs_grp_00835
+Flatten layout cell (no schematic): __noc_lvs_grp_00836
+Flatten layout cell (no schematic): __noc_lvs_grp_00837
+Flatten layout cell (no schematic): __noc_lvs_grp_00856
+Flatten layout cell (no schematic): __noc_lvs_grp_00857
+Flatten layout cell (no schematic): __noc_lvs_grp_00858
+Flatten layout cell (no schematic): __noc_lvs_grp_00859
+Flatten layout cell (no schematic): __noc_lvs_grp_00860
+Flatten layout cell (no schematic): __noc_lvs_grp_00870
+Flatten layout cell (no schematic): __noc_lvs_grp_00871
+Flatten layout cell (no schematic): __noc_lvs_grp_00872
+Flatten layout cell (no schematic): __noc_lvs_grp_01092
+Flatten layout cell (no schematic): __noc_lvs_grp_01093
+Flatten layout cell (no schematic): __noc_lvs_grp_01094
+Flatten layout cell (no schematic): __noc_lvs_grp_01105
+Flatten layout cell (no schematic): __noc_lvs_grp_01106
+Flatten layout cell (no schematic): __noc_lvs_grp_00634
+Flatten layout cell (no schematic): __noc_lvs_grp_00635
+Flatten layout cell (no schematic): __noc_lvs_grp_00636
+Flatten layout cell (no schematic): __noc_lvs_grp_00607
+Flatten layout cell (no schematic): __noc_lvs_grp_00608
+Flatten layout cell (no schematic): __noc_lvs_grp_00604
+Flatten layout cell (no schematic): __noc_lvs_grp_00605
+Flatten layout cell (no schematic): __noc_lvs_grp_00606
+Flatten layout cell (no schematic): __noc_lvs_grp_01069
+Flatten layout cell (no schematic): __noc_lvs_grp_01070
+Flatten layout cell (no schematic): __noc_lvs_grp_01071
+Flatten layout cell (no schematic): __noc_lvs_grp_01072
+Flatten layout cell (no schematic): __noc_lvs_grp_00838
+Flatten layout cell (no schematic): __noc_lvs_grp_00839
+Flatten layout cell (no schematic): __noc_lvs_grp_00840
+Flatten layout cell (no schematic): __noc_lvs_grp_00074
+Flatten layout cell (no schematic): __noc_lvs_grp_00075
+Flatten layout cell (no schematic): __noc_lvs_grp_00077
+Flatten layout cell (no schematic): __noc_lvs_grp_00078
+Flatten layout cell (no schematic): __noc_lvs_grp_00079
+Flatten layout cell (no schematic): __noc_lvs_grp_00080
+Flatten layout cell (no schematic): __noc_lvs_grp_00081
+Flatten layout cell (no schematic): __noc_lvs_grp_00082
+Flatten layout cell (no schematic): __noc_lvs_grp_00083
+Flatten layout cell (no schematic): __noc_lvs_grp_00235
+Flatten layout cell (no schematic): __noc_lvs_grp_00236
+Flatten layout cell (no schematic): __noc_lvs_grp_00237
+Flatten layout cell (no schematic): __noc_lvs_grp_00239
+Flatten layout cell (no schematic): __noc_lvs_grp_00241
+Flatten layout cell (no schematic): __noc_lvs_grp_00242
+Flatten layout cell (no schematic): __noc_lvs_grp_00224
+Flatten layout cell (no schematic): __noc_lvs_grp_00225
+Flatten layout cell (no schematic): __noc_lvs_grp_00226
+Flatten layout cell (no schematic): __noc_lvs_grp_00227
+Flatten layout cell (no schematic): __noc_lvs_grp_00228
+Flatten layout cell (no schematic): __noc_lvs_grp_00229
+Flatten layout cell (no schematic): __noc_lvs_grp_00072
+Flatten layout cell (no schematic): __noc_lvs_grp_00073
+Flatten layout cell (no schematic): __noc_lvs_grp_00173
+Flatten layout cell (no schematic): __noc_lvs_grp_00174
+Flatten layout cell (no schematic): __noc_lvs_grp_00175
+Flatten layout cell (no schematic): __noc_lvs_grp_00176
+Flatten layout cell (no schematic): __noc_lvs_grp_00060
+Flatten layout cell (no schematic): __noc_lvs_grp_00061
+Flatten layout cell (no schematic): __noc_lvs_grp_00062
+Flatten layout cell (no schematic): __noc_lvs_grp_00063
+Flatten layout cell (no schematic): __noc_lvs_grp_00188
+Flatten layout cell (no schematic): __noc_lvs_grp_00189
+Flatten layout cell (no schematic): __noc_lvs_grp_00190
+Flatten layout cell (no schematic): __noc_lvs_grp_00191
+Flatten layout cell (no schematic): __noc_lvs_grp_00206
+Flatten layout cell (no schematic): __noc_lvs_grp_00210
+Flatten layout cell (no schematic): __noc_lvs_grp_00211
+Flatten layout cell (no schematic): __noc_lvs_grp_00212
+Flatten layout cell (no schematic): __noc_lvs_grp_00394
+Flatten layout cell (no schematic): __noc_lvs_grp_00209
+Flatten layout cell (no schematic): __noc_lvs_grp_00069
+Flatten layout cell (no schematic): __noc_lvs_grp_00070
+Flatten layout cell (no schematic): __noc_lvs_grp_00055
+Flatten layout cell (no schematic): __noc_lvs_grp_00056
+Flatten layout cell (no schematic): __noc_lvs_grp_00057
+Flatten layout cell (no schematic): __noc_lvs_grp_00064
+Flatten layout cell (no schematic): __noc_lvs_grp_00054
+Flatten layout cell (no schematic): __noc_lvs_grp_00177
+Flatten layout cell (no schematic): __noc_lvs_grp_00192
+Flatten layout cell (no schematic): __noc_lvs_grp_00797
+Flatten layout cell (no schematic): __noc_lvs_grp_00798
+Flatten layout cell (no schematic): __noc_lvs_grp_00799
+Flatten layout cell (no schematic): __noc_lvs_grp_00800
+Flatten layout cell (no schematic): __noc_lvs_grp_00801
+Flatten layout cell (no schematic): __noc_lvs_grp_01028
+Flatten layout cell (no schematic): __noc_lvs_grp_01029
+Flatten layout cell (no schematic): __noc_lvs_grp_01030
+Flatten layout cell (no schematic): __noc_lvs_grp_00818
+Flatten layout cell (no schematic): __noc_lvs_grp_00819
+Flatten layout cell (no schematic): __noc_lvs_grp_00570
+Flatten layout cell (no schematic): __noc_lvs_grp_00571
+Flatten layout cell (no schematic): __noc_lvs_grp_00572
+Flatten layout cell (no schematic): __noc_lvs_grp_00573
+Flatten layout cell (no schematic): __noc_lvs_grp_00574
+Flatten layout cell (no schematic): __noc_lvs_grp_00775
+Flatten layout cell (no schematic): __noc_lvs_grp_00776
+Flatten layout cell (no schematic): __noc_lvs_grp_01049
+Flatten layout cell (no schematic): __noc_lvs_grp_01050
+Flatten layout cell (no schematic): __noc_lvs_grp_01051
+Flatten layout cell (no schematic): __noc_lvs_grp_00817
+Flatten layout cell (no schematic): __noc_lvs_grp_00590
+Flatten layout cell (no schematic): __noc_lvs_grp_00591
+Flatten layout cell (no schematic): __noc_lvs_grp_00553
+Flatten layout cell (no schematic): __noc_lvs_grp_00554
+Flatten layout cell (no schematic): __noc_lvs_grp_00575
+Flatten layout cell (no schematic): __noc_lvs_grp_00550
+Flatten layout cell (no schematic): __noc_lvs_grp_00551
+Flatten layout cell (no schematic): __noc_lvs_grp_00552
+Flatten layout cell (no schematic): __noc_lvs_grp_01005
+Flatten layout cell (no schematic): __noc_lvs_grp_01006
+Flatten layout cell (no schematic): __noc_lvs_grp_01031
+Flatten layout cell (no schematic): __noc_lvs_grp_00802
+Flatten layout cell (no schematic): __noc_lvs_grp_00777
+Flatten layout cell (no schematic): __noc_lvs_grp_00778
+Flatten layout cell (no schematic): __noc_lvs_grp_00779
+Flatten layout cell (no schematic): __noc_lvs_grp_01002
+Flatten layout cell (no schematic): __noc_lvs_grp_01003
+Flatten layout cell (no schematic): __noc_lvs_grp_01004
+Flatten layout cell (no schematic): __noc_lvs_grp_00682
+Flatten layout cell (no schematic): __noc_lvs_grp_00335
+Flatten layout cell (no schematic): __noc_lvs_grp_00336
+Flatten layout cell (no schematic): __noc_lvs_grp_00337
+Flatten layout cell (no schematic): __noc_lvs_grp_00010
+Flatten layout cell (no schematic): __noc_lvs_grp_00011
+Flatten layout cell (no schematic): __noc_lvs_grp_00098
+Flatten layout cell (no schematic): __noc_lvs_grp_00099
+Flatten layout cell (no schematic): __noc_lvs_grp_00100
+Flatten layout cell (no schematic): __noc_lvs_grp_00919
+Flatten layout cell (no schematic): __noc_lvs_grp_00920
+Flatten layout cell (no schematic): __noc_lvs_grp_00472
+Flatten layout cell (no schematic): __noc_lvs_grp_00473
+Flatten layout cell (no schematic): __noc_lvs_grp_00474
+Flatten layout cell (no schematic): __noc_lvs_grp_00246
+Flatten layout cell (no schematic): __noc_lvs_grp_00248
+Flatten layout cell (no schematic): __noc_lvs_grp_00252
+Flatten layout cell (no schematic): __noc_lvs_grp_00253
+Flatten layout cell (no schematic): __noc_lvs_grp_00254
+Flatten layout cell (no schematic): __noc_lvs_grp_00255
+Flatten layout cell (no schematic): __noc_lvs_grp_00270
+Flatten layout cell (no schematic): __noc_lvs_grp_00271
+Flatten layout cell (no schematic): __noc_lvs_grp_00272
+Flatten layout cell (no schematic): __noc_lvs_grp_00273
+Flatten layout cell (no schematic): __noc_lvs_grp_00274
+Flatten layout cell (no schematic): __noc_lvs_grp_00289
+Flatten layout cell (no schematic): __noc_lvs_grp_00290
+Flatten layout cell (no schematic): __noc_lvs_grp_00291
+Flatten layout cell (no schematic): __noc_lvs_grp_00292
+Flatten layout cell (no schematic): __noc_lvs_grp_00293
+Flatten layout cell (no schematic): __noc_lvs_grp_00311
+Flatten layout cell (no schematic): __noc_lvs_grp_00312
+Flatten layout cell (no schematic): __noc_lvs_grp_00313
+Flatten layout cell (no schematic): __noc_lvs_grp_00314
+Flatten layout cell (no schematic): __noc_lvs_grp_00315
+Flatten layout cell (no schematic): __noc_lvs_grp_00679
+Flatten layout cell (no schematic): __noc_lvs_grp_00680
+Flatten layout cell (no schematic): __noc_lvs_grp_00756
+Flatten layout cell (no schematic): __noc_lvs_grp_00757
+Flatten layout cell (no schematic): __noc_lvs_grp_00758
+Flatten layout cell (no schematic): __noc_lvs_grp_00957
+Flatten layout cell (no schematic): __noc_lvs_grp_00958
+Flatten layout cell (no schematic): __noc_lvs_grp_00700
+Flatten layout cell (no schematic): __noc_lvs_grp_00701
+Flatten layout cell (no schematic): __noc_lvs_grp_00510
+Flatten layout cell (no schematic): __noc_lvs_grp_00513
+Flatten layout cell (no schematic): __noc_lvs_grp_00514
+Flatten layout cell (no schematic): __noc_lvs_grp_00515
+Flatten layout cell (no schematic): __noc_lvs_grp_00726
+Flatten layout cell (no schematic): __noc_lvs_grp_00728
+Flatten layout cell (no schematic): __noc_lvs_grp_00729
+Flatten layout cell (no schematic): __noc_lvs_grp_00730
+Flatten layout cell (no schematic): __noc_lvs_grp_00731
+Flatten layout cell (no schematic): __noc_lvs_grp_00976
+Flatten layout cell (no schematic): __noc_lvs_grp_00977
+Flatten layout cell (no schematic): __noc_lvs_grp_00754
+Flatten layout cell (no schematic): __noc_lvs_grp_00755
+Flatten layout cell (no schematic): __noc_lvs_grp_00727
+Flatten layout cell (no schematic): __noc_lvs_grp_00956
+Flatten layout cell (no schematic): __noc_lvs_grp_00534
+Flatten layout cell (no schematic): __noc_lvs_grp_00535
+Flatten layout cell (no schematic): __noc_lvs_grp_00536
+Flatten layout cell (no schematic): __noc_lvs_grp_00537
+Flatten layout cell (no schematic): __noc_lvs_grp_00511
+Flatten layout cell (no schematic): __noc_lvs_grp_00512
+Flatten layout cell (no schematic): __noc_lvs_grp_00489
+Flatten layout cell (no schematic): __noc_lvs_grp_00490
+Flatten layout cell (no schematic): __noc_lvs_grp_00491
+Flatten layout cell (no schematic): __noc_lvs_grp_00492
+Flatten layout cell (no schematic): __noc_lvs_grp_00493
+Flatten layout cell (no schematic): __noc_lvs_grp_00937
+Flatten layout cell (no schematic): __noc_lvs_grp_00938
+Flatten layout cell (no schematic): __noc_lvs_grp_00939
+Flatten layout cell (no schematic): __noc_lvs_grp_00702
+Flatten layout cell (no schematic): __noc_lvs_grp_00732
+Flatten layout cell (no schematic): __noc_lvs_grp_00703
+Flatten layout cell (no schematic): __noc_lvs_grp_00704
+Flatten layout cell (no schematic): __noc_lvs_grp_00159
+Flatten layout cell (no schematic): __noc_lvs_grp_00160
+Flatten layout cell (no schematic): __noc_lvs_grp_00161
+Flatten layout cell (no schematic): __noc_lvs_grp_00136
+Flatten layout cell (no schematic): __noc_lvs_grp_00137
+Flatten layout cell (no schematic): __noc_lvs_grp_00138
+Flatten layout cell (no schematic): __noc_lvs_grp_00025
+Flatten layout cell (no schematic): __noc_lvs_grp_00027
+Flatten layout cell (no schematic): __noc_lvs_grp_00028
+Flatten layout cell (no schematic): __noc_lvs_grp_00139
+Flatten layout cell (no schematic): __noc_lvs_grp_00140
+Flatten layout cell (no schematic): __noc_lvs_grp_00114
+Flatten layout cell (no schematic): __noc_lvs_grp_00115
+Flatten layout cell (no schematic): __noc_lvs_grp_00116
+Flatten layout cell (no schematic): __noc_lvs_grp_00135
+Flatten layout cell (no schematic): __noc_lvs_grp_00026
+Flatten layout cell (no schematic): __noc_lvs_grp_00041
+Flatten layout cell (no schematic): __noc_lvs_grp_00042
+Flatten layout cell (no schematic): __noc_lvs_grp_00043
+Flatten layout cell (no schematic): __noc_lvs_grp_00029
+Flatten layout cell (no schematic): __noc_lvs_grp_00017
+Flatten layout cell (no schematic): __noc_lvs_grp_00018
+Flatten layout cell (no schematic): __noc_lvs_grp_00019
+Flatten layout cell (no schematic): __noc_lvs_grp_00016
+Flatten layout cell (no schematic): __noc_lvs_grp_00118
+Flatten layout cell (no schematic): __noc_lvs_grp_00316
+Flatten layout cell (no schematic): __noc_lvs_grp_00117
+Flatten layout cell (no schematic): __noc_lvs_grp_00005
+Flatten layout cell (no schematic): __noc_lvs_grp_00007
+Flatten layout cell (no schematic): __noc_lvs_grp_00008
+Flatten layout cell (no schematic): __noc_lvs_grp_00275
+Flatten layout cell (no schematic): __noc_lvs_grp_00102
+Flatten layout cell (no schematic): __noc_lvs_grp_00012
+Flatten layout cell (no schematic): __noc_lvs_grp_00013
+Flatten layout cell (no schematic): __noc_lvs_grp_00002
+Flatten layout cell (no schematic): __noc_lvs_grp_00000
+Flatten layout cell (no schematic): __noc_lvs_grp_00001
+Flatten layout cell (no schematic): __noc_lvs_grp_00453
+Flatten layout cell (no schematic): __noc_lvs_grp_00455
+Flatten layout cell (no schematic): __noc_lvs_grp_00456
+Flatten layout cell (no schematic): __noc_lvs_grp_00901
+Flatten layout cell (no schematic): __noc_lvs_grp_00902
+Flatten layout cell (no schematic): __noc_lvs_grp_00457
+Flatten layout cell (no schematic): __noc_lvs_grp_00683
+Flatten layout cell (no schematic): __noc_lvs_grp_00684
+Flatten layout cell (no schematic): __noc_lvs_grp_00639
+Flatten layout cell (no schematic): __noc_lvs_grp_00640
+Flatten layout cell (no schematic): __noc_lvs_grp_00657
+Flatten layout cell (no schematic): __noc_lvs_grp_00658
+Flatten layout cell (no schematic): __noc_lvs_grp_00659
+Flatten layout cell (no schematic): __noc_lvs_grp_00660
+Flatten layout cell (no schematic): __noc_lvs_grp_00661
+Flatten layout cell (no schematic): __noc_lvs_grp_00900
+Flatten layout cell (no schematic): __noc_lvs_grp_00681
+Flatten layout cell (no schematic): __noc_lvs_grp_00475
+Flatten layout cell (no schematic): __noc_lvs_grp_00476
+Flatten layout cell (no schematic): __noc_lvs_grp_00454
+Flatten layout cell (no schematic): __noc_lvs_grp_00438
+Flatten layout cell (no schematic): __noc_lvs_grp_00458
+Flatten layout cell (no schematic): __noc_lvs_grp_00435
+Flatten layout cell (no schematic): __noc_lvs_grp_00436
+Flatten layout cell (no schematic): __noc_lvs_grp_00880
+Flatten layout cell (no schematic): __noc_lvs_grp_00881
+Flatten layout cell (no schematic): __noc_lvs_grp_00882
+Flatten layout cell (no schematic): __noc_lvs_grp_00641
+Flatten layout cell (no schematic): __noc_lvs_grp_00642
+Flatten layout cell (no schematic): __noc_lvs_grp_00662
+Flatten layout cell (no schematic): __noc_lvs_grp_01379
+Flatten layout cell (no schematic): __noc_lvs_grp_01380
+Flatten layout cell (no schematic): __noc_lvs_grp_01382
+Flatten layout cell (no schematic): __noc_lvs_grp_01796
+Flatten layout cell (no schematic): __noc_lvs_grp_01797
+Flatten layout cell (no schematic): __noc_lvs_grp_01798
+Flatten layout cell (no schematic): __noc_lvs_grp_01154
+Flatten layout cell (no schematic): __noc_lvs_grp_01155
+Flatten layout cell (no schematic): __noc_lvs_grp_01156
+Flatten layout cell (no schematic): __noc_lvs_grp_01560
+Flatten layout cell (no schematic): __noc_lvs_grp_01563
+Flatten layout cell (no schematic): __noc_lvs_grp_01564
+Flatten layout cell (no schematic): __noc_lvs_grp_01995
+Flatten layout cell (no schematic): __noc_lvs_grp_01996
+Flatten layout cell (no schematic): __noc_lvs_grp_01997
+Flatten layout cell (no schematic): __noc_lvs_grp_01999
+Flatten layout cell (no schematic): __noc_lvs_grp_01574
+Flatten layout cell (no schematic): __noc_lvs_grp_01577
+Flatten layout cell (no schematic): __noc_lvs_grp_01578
+Flatten layout cell (no schematic): __noc_lvs_grp_01592
+Flatten layout cell (no schematic): __noc_lvs_grp_01593
+Flatten layout cell (no schematic): __noc_lvs_grp_01595
+Flatten layout cell (no schematic): __noc_lvs_grp_01596
+Flatten layout cell (no schematic): __noc_lvs_grp_01609
+Flatten layout cell (no schematic): __noc_lvs_grp_01610
+Flatten layout cell (no schematic): __noc_lvs_grp_01630
+Flatten layout cell (no schematic): __noc_lvs_grp_01631
+Flatten layout cell (no schematic): __noc_lvs_grp_02136
+Flatten layout cell (no schematic): __noc_lvs_grp_02137
+Flatten layout cell (no schematic): __noc_lvs_grp_01654
+Flatten layout cell (no schematic): __noc_lvs_grp_01838
+Flatten layout cell (no schematic): __noc_lvs_grp_01841
+Flatten layout cell (no schematic): __noc_lvs_grp_01842
+Flatten layout cell (no schematic): __noc_lvs_grp_01843
+Flatten layout cell (no schematic): __noc_lvs_grp_02015
+Flatten layout cell (no schematic): __noc_lvs_grp_02016
+Flatten layout cell (no schematic): __noc_lvs_grp_02017
+Flatten layout cell (no schematic): __noc_lvs_grp_02018
+Flatten layout cell (no schematic): __noc_lvs_grp_02019
+Flatten layout cell (no schematic): __noc_lvs_grp_02036
+Flatten layout cell (no schematic): __noc_lvs_grp_02037
+Flatten layout cell (no schematic): __noc_lvs_grp_02038
+Flatten layout cell (no schematic): __noc_lvs_grp_02039
+Flatten layout cell (no schematic): __noc_lvs_grp_02040
+Flatten layout cell (no schematic): __noc_lvs_grp_02060
+Flatten layout cell (no schematic): __noc_lvs_grp_02061
+Flatten layout cell (no schematic): __noc_lvs_grp_02062
+Flatten layout cell (no schematic): __noc_lvs_grp_02155
+Flatten layout cell (no schematic): __noc_lvs_grp_02156
+Flatten layout cell (no schematic): __noc_lvs_grp_02157
+Flatten layout cell (no schematic): __noc_lvs_grp_02167
+Flatten layout cell (no schematic): __noc_lvs_grp_01866
+Flatten layout cell (no schematic): __noc_lvs_grp_01867
+Flatten layout cell (no schematic): __noc_lvs_grp_01868
+Flatten layout cell (no schematic): __noc_lvs_grp_01869
+Flatten layout cell (no schematic): __noc_lvs_grp_01840
+Flatten layout cell (no schematic): __noc_lvs_grp_01839
+Flatten layout cell (no schematic): __noc_lvs_grp_01816
+Flatten layout cell (no schematic): __noc_lvs_grp_01817
+Flatten layout cell (no schematic): __noc_lvs_grp_01818
+Flatten layout cell (no schematic): __noc_lvs_grp_01819
+Flatten layout cell (no schematic): __noc_lvs_grp_01820
+Flatten layout cell (no schematic): __noc_lvs_grp_02145
+Flatten layout cell (no schematic): __noc_lvs_grp_02146
+Flatten layout cell (no schematic): __noc_lvs_grp_02147
+Flatten layout cell (no schematic): __noc_lvs_grp_02020
+Flatten layout cell (no schematic): __noc_lvs_grp_01436
+Flatten layout cell (no schematic): __noc_lvs_grp_01437
+Flatten layout cell (no schematic): __noc_lvs_grp_01438
+Flatten layout cell (no schematic): __noc_lvs_grp_01396
+Flatten layout cell (no schematic): __noc_lvs_grp_01397
+Flatten layout cell (no schematic): __noc_lvs_grp_01398
+Flatten layout cell (no schematic): __noc_lvs_grp_01399
+Flatten layout cell (no schematic): __noc_lvs_grp_01191
+Flatten layout cell (no schematic): __noc_lvs_grp_01193
+Flatten layout cell (no schematic): __noc_lvs_grp_01194
+Flatten layout cell (no schematic): __noc_lvs_grp_01195
+Flatten layout cell (no schematic): __noc_lvs_grp_01633
+Flatten layout cell (no schematic): __noc_lvs_grp_01634
+Flatten layout cell (no schematic): __noc_lvs_grp_00960
+Flatten layout cell (no schematic): __noc_lvs_grp_01415
+Flatten layout cell (no schematic): __noc_lvs_grp_01416
+Flatten layout cell (no schematic): __noc_lvs_grp_01417
+Flatten layout cell (no schematic): __noc_lvs_grp_01418
+Flatten layout cell (no schematic): __noc_lvs_grp_01419
+Flatten layout cell (no schematic): __noc_lvs_grp_01632
+Flatten layout cell (no schematic): __noc_lvs_grp_01655
+Flatten layout cell (no schematic): __noc_lvs_grp_01656
+Flatten layout cell (no schematic): __noc_lvs_grp_01657
+Flatten layout cell (no schematic): __noc_lvs_grp_01213
+Flatten layout cell (no schematic): __noc_lvs_grp_01192
+Flatten layout cell (no schematic): __noc_lvs_grp_01439
+Flatten layout cell (no schematic): __noc_lvs_grp_00979
+Flatten layout cell (no schematic): __noc_lvs_grp_01211
+Flatten layout cell (no schematic): __noc_lvs_grp_01212
+Flatten layout cell (no schematic): __noc_lvs_grp_01173
+Flatten layout cell (no schematic): __noc_lvs_grp_01174
+Flatten layout cell (no schematic): __noc_lvs_grp_01175
+Flatten layout cell (no schematic): __noc_lvs_grp_01176
+Flatten layout cell (no schematic): __noc_lvs_grp_01177
+Flatten layout cell (no schematic): __noc_lvs_grp_01635
+Flatten layout cell (no schematic): __noc_lvs_grp_01611
+Flatten layout cell (no schematic): __noc_lvs_grp_01612
+Flatten layout cell (no schematic): __noc_lvs_grp_01613
+Flatten layout cell (no schematic): __noc_lvs_grp_01400
+Flatten layout cell (no schematic): __noc_lvs_grp_01576
+Flatten layout cell (no schematic): __noc_lvs_grp_01342
+Flatten layout cell (no schematic): __noc_lvs_grp_01343
+Flatten layout cell (no schematic): __noc_lvs_grp_01344
+Flatten layout cell (no schematic): __noc_lvs_grp_01362
+Flatten layout cell (no schematic): __noc_lvs_grp_01363
+Flatten layout cell (no schematic): __noc_lvs_grp_01381
+Flatten layout cell (no schematic): __noc_lvs_grp_01135
+Flatten layout cell (no schematic): __noc_lvs_grp_01136
+Flatten layout cell (no schematic): __noc_lvs_grp_01137
+Flatten layout cell (no schematic): __noc_lvs_grp_01138
+Flatten layout cell (no schematic): __noc_lvs_grp_01361
+Flatten layout cell (no schematic): __noc_lvs_grp_00904
+Flatten layout cell (no schematic): __noc_lvs_grp_01139
+Flatten layout cell (no schematic): __noc_lvs_grp_01345
+Flatten layout cell (no schematic): __noc_lvs_grp_01360
+Flatten layout cell (no schematic): __noc_lvs_grp_01594
+Flatten layout cell (no schematic): __noc_lvs_grp_01575
+Flatten layout cell (no schematic): __noc_lvs_grp_01383
+Flatten layout cell (no schematic): __noc_lvs_grp_00922
+Flatten layout cell (no schematic): __noc_lvs_grp_01157
+Flatten layout cell (no schematic): __noc_lvs_grp_01158
+Flatten layout cell (no schematic): __noc_lvs_grp_01119
+Flatten layout cell (no schematic): __noc_lvs_grp_01116
+Flatten layout cell (no schematic): __noc_lvs_grp_01117
+Flatten layout cell (no schematic): __noc_lvs_grp_01118
+Flatten layout cell (no schematic): __noc_lvs_grp_01364
+Flatten layout cell (no schematic): __noc_lvs_grp_01561
+Flatten layout cell (no schematic): __noc_lvs_grp_01562
+Flatten layout cell (no schematic): __noc_lvs_grp_02138
+Flatten layout cell (no schematic): __noc_lvs_grp_01978
+Flatten layout cell (no schematic): __noc_lvs_grp_01979
+Flatten layout cell (no schematic): __noc_lvs_grp_01980
+Flatten layout cell (no schematic): __noc_lvs_grp_01782
+Flatten layout cell (no schematic): __noc_lvs_grp_01998
+Flatten layout cell (no schematic): __noc_lvs_grp_01799
+Flatten layout cell (no schematic): __noc_lvs_grp_01800
+Flatten layout cell (no schematic): __noc_lvs_grp_01779
+Flatten layout cell (no schematic): __noc_lvs_grp_01780
+Flatten layout cell (no schematic): __noc_lvs_grp_01781
+Flatten layout cell (no schematic): __noc_lvs_grp_02126
+Flatten layout cell (no schematic): __noc_lvs_grp_02127
+Flatten layout cell (no schematic): __noc_lvs_grp_02128
+Flatten layout cell (no schematic): __noc_lvs_grp_02129
+Flatten layout cell (no schematic): __noc_lvs_grp_02130
+Flatten layout cell (no schematic): __noc_lvs_grp_02131
+Flatten layout cell (no schematic): __noc_lvs_grp_02132
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__TAPVPWRVGND_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__FILL_8
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__FILL_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__FILL_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__FILL_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__A2111O_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__A2111O_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__A211O_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__A21BO_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__A21BO_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__A22OI_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__A2BB2O_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__A2BB2O_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__A311OI_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__A311O_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__A311O_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__A32OI_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__A32OI_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__A32O_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__A32O_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__A41O_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__A41O_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__AND2B_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__AND2B_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__AND2B_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__AND3B_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__AND3B_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__AND4BB_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__AND4BB_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__AND4BB_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__AND4B_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__BUFBUF_16
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__BUFBUF_8
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__BUFINV_8
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__BUF_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__CLKDLYBUF4S15_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__CLKDLYBUF4S15_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__CLKDLYBUF4S18_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__CLKDLYBUF4S18_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__CLKDLYBUF4S25_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__CLKDLYBUF4S25_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__CLKDLYBUF4S50_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__CLKDLYBUF4S50_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__CLKINVLP_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__DECAP_12
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__DECAP_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__DECAP_6
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__DECAP_8
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__DFBBN_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__DFBBN_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__DFBBP_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__DFRBP_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__DFRBP_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__DFRTN_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__DFRTP_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__DFSBP_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__DFSBP_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__DFSTP_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__DFSTP_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__DFSTP_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__DFXBP_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__DFXBP_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__DFXTP_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__DFXTP_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__DFXTP_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__DLCLKP_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__DLCLKP_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__DLCLKP_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__DLRBN_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__DLRBN_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__DLRBP_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__DLRBP_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__DLRTN_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__DLRTN_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__DLRTN_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__DLRTP_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__DLRTP_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__DLRTP_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__DLXBN_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__DLXBN_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__DLXBP_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__DLXTN_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__DLXTN_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__DLXTN_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__DLXTP_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__DLYGATE4SD1_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__DLYGATE4SD2_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__DLYMETAL6S4S_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__DLYMETAL6S6S_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__EBUFN_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__EBUFN_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__EBUFN_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__EBUFN_8
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__EDFXBP_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__EINVN_0
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__EINVN_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__EINVN_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__EINVN_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__EINVN_8
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__EINVP_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__EINVP_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__EINVP_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__EINVP_8
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__FAHCIN_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__FAHCON_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__FAH_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__FA_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__FA_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__FA_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__HA_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__HA_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__HA_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__INV_12
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__INV_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__LPFLOW_BLEEDER_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__LPFLOW_CLKBUFKAPWR_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__LPFLOW_CLKBUFKAPWR_16
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__LPFLOW_CLKBUFKAPWR_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__LPFLOW_CLKBUFKAPWR_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__LPFLOW_CLKBUFKAPWR_8
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__LPFLOW_CLKINVKAPWR_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__LPFLOW_CLKINVKAPWR_16
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__LPFLOW_CLKINVKAPWR_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__LPFLOW_CLKINVKAPWR_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__LPFLOW_CLKINVKAPWR_8
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__LPFLOW_DECAPKAPWR_12
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__LPFLOW_DECAPKAPWR_3
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__LPFLOW_DECAPKAPWR_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__LPFLOW_DECAPKAPWR_6
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__LPFLOW_DECAPKAPWR_8
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__LPFLOW_INPUTISO0N_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__LPFLOW_INPUTISO0P_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__LPFLOW_INPUTISO1N_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__LPFLOW_INPUTISO1P_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__LPFLOW_INPUTISOLATCH_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__LPFLOW_ISOBUFSRCKAPWR_16
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__LPFLOW_ISOBUFSRC_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__LPFLOW_ISOBUFSRC_16
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__LPFLOW_ISOBUFSRC_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__LPFLOW_ISOBUFSRC_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__LPFLOW_ISOBUFSRC_8
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__LPFLOW_LSBUF_LH_HL_ISOWELL_TAP_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__LPFLOW_LSBUF_LH_HL_ISOWELL_TAP_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__LPFLOW_LSBUF_LH_HL_ISOWELL_TAP_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__LPFLOW_LSBUF_LH_ISOWELL_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__LPFLOW_LSBUF_LH_ISOWELL_TAP_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__LPFLOW_LSBUF_LH_ISOWELL_TAP_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__LPFLOW_LSBUF_LH_ISOWELL_TAP_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__MACRO_SPARECELL
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__CONB_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__MAJ3_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__MAJ3_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__MAJ3_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__MUX2_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__MUX2_8
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__MUX4_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__MUX4_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__NAND3B_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__NAND3B_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__NAND4BB_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__NAND4BB_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__NAND4B_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__NAND4B_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__NAND4_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__NAND4_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__NOR2_8
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__NOR4BB_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__NOR4BB_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__NOR4B_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__O2111AI_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__O2111A_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__O2111A_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__O211AI_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__O211AI_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__O211A_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__O211A_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__O21BAI_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__O21BAI_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__O21BA_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__O21BA_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__O221A_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__O221A_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__O2BB2A_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__O2BB2A_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__O311A_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__O311A_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__O32AI_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__O32A_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__O32A_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__O41AI_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__O41A_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__O41A_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__OR2B_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__OR2B_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__OR2B_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__OR3B_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__OR3B_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__OR4BB_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__OR4BB_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__OR4BB_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__OR4B_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__OR4B_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__OR4_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__PROBEC_P_8
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__PROBE_P_8
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__SDFBBN_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__SDFBBN_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__SDFBBP_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__SDFRBP_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__SDFRBP_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__SDFRTN_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__SDFRTP_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__SDFRTP_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__SDFRTP_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__SDFSBP_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__SDFSBP_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__SDFSTP_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__SDFSTP_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__SDFSTP_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__SDFXBP_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__SDFXBP_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__SDFXTP_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__SDFXTP_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__SDFXTP_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__SDLCLKP_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__SDLCLKP_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__SDLCLKP_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__SEDFXBP_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__SEDFXBP_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__SEDFXTP_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__SEDFXTP_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__SEDFXTP_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__TAPVGND2_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__TAPVGND_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__TAP_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__TAP_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__XNOR2_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__XNOR3_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__XNOR3_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__XNOR3_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__XOR2_4
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__XOR3_1
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__XOR3_2
+Flatten schematic circuit (no layout): SKY130_FD_SC_HD__XOR3_4
+[NoC LVS] END Hierarchy alignment in 0.39 s
+[NoC LVS] BEGIN Layout simplification at 2026-11-08 19:15:44 -0600
+[NoC LVS] END Layout simplification in 0.02 s
+[NoC LVS] BEGIN Reference simplification at 2026-11-08 19:15:44 -0600
+[NoC LVS] END Reference simplification in 12.98 s
+[NoC LVS] BEGIN Circuit comparison at 2026-11-08 19:15:57 -0600
+Comparing netlists ..
+.. 100%
+[NoC LVS] END Circuit comparison in 1.82 s
+2026-11-08 19:15:59 -0600: LVS Total Run time 31.666245 seconds
+2026-11-08 19:15:59 -0600: ==========================================
+2026-11-08 19:15:59 -0600: INFO : Congratulations! Netlists match.
+2026-11-08 19:15:59 -0600: ==========================================
+Writing netlist: /Users/taha.ibrah/Downloads/noc-router-mesh/rtl_gds/reports/drc_lvs/noc_mesh_grouped_extracted.cir ..
+Writing LVS database: /Users/taha.ibrah/Downloads/noc-router-mesh/rtl_gds/reports/drc_lvs/noc_mesh_grouped.lvsdb ..
+Writing LVS database ..
+.. 45 MB
+.. 49 MB
+.. 52 MB
+.. 56 MB
+.. 65 MB
+.. 75 MB
+.. 77 MB
+.. 80 MB
+.. 82 MB
+.. 84 MB
+.. 86 MB
+.. 89 MB
+.. 91 MB
+.. 93 MB
+.. 95 MB
+.. 97 MB
+.. 100 MB
+.. 102 MB
+.. 104 MB
+.. 106 MB
+.. 108 MB
+.. 110 MB
+.. 112 MB
+.. 114 MB
+.. 117 MB
+.. 118 MB
+.. 121 MB
+.. 123 MB
+.. 125 MB
+.. 127 MB
+.. 130 MB
+.. 132 MB
+.. 134 MB
+.. 136 MB
+.. 139 MB
+.. 141 MB
+.. 143 MB
+.. 145 MB
+.. 147 MB
+.. 149 MB
+.. 151 MB
+.. 153 MB
+.. 155 MB
+.. 157 MB
+.. 160 MB
+.. 162 MB
+.. 164 MB
+.. 166 MB
+.. 168 MB
+.. 171 MB
+.. 173 MB
+.. 175 MB
+.. 177 MB
+.. 179 MB
+.. 197 MB
+.. 213 MB
+.. 214 MB
+.. 219 MB
+.. 230 MB
+.. 239 MB
+.. 241 MB
+.. 261 MB

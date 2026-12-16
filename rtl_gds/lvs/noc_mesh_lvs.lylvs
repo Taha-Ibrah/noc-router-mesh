@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="utf-8"?>
+<klayout-macro>
+  <description>NoC SKY130 LVS with VPP guard and antenna-diode recognition</description>
+  <category>lvs</category>
+  <autorun>false</autorun>
+  <interpreter>dsl</interpreter>
+  <dsl-interpreter-name>lvs-dsl-xml</dsl-interpreter-name>
+  <text><![CDATA[
+# PURPOSE: COMPARE THE FINISHED NOC GDS WITH ITS MATCHING REFERENCE NETLIST.
+# GOAL: AVOID QUADRATIC TOP-LEVEL GLOBAL-NET MERGING AND VERIFY REAL DIODES.
+# HOW: GROUP INSTANCES AT IDENTICAL COORDINATES FOR LVS ONLY; KEEP THE PDK
+#      CHECKS, GUARD EMPTY VPP MARKERS, AND SUPPLY THE GLOBAL
+#      P-SUBSTRATE TERMINAL FOR MARKED N+ DIODES WITHOUT A LOCAL TAP RING,
+#      PRESERVE REFERENCE DIODE AREA/PERIMETER, AND CHECK TOP PORT LABELS.
+
+$stdout.sync = true
+$stderr.sync = true
+
+def noc_phase(name)
+  started = Process.clock_gettime(Process::CLOCK_MONOTONIC)
+  puts "[NoC LVS] BEGIN #{name} at #{Time.now}"
+  value = yield
+  puts format("[NoC LVS] END %s in %.2f s", name, Process.clock_gettime(Process::CLOCK_MONOTONIC) - started)
+  value
+end
+
+class << self
+  alias_method :extract_devices_without_noc_guard, :extract_devices
+
+  def extract_devices(extractor, layers)
+    marker = layers["M"]
+    if extractor.name.start_with?("sky130_fd_pr__cap_vpp_") && marker && marker.is_empty?
+      puts "[NoC LVS] Skip #{extractor.name}: required marker layer is empty."
+      return nil
+    end
+
+    started = Process.clock_gettime(Process::CLOCK_MONOTONIC)
+    puts "[NoC LVS] Begin #{extractor.name}"
+    result = extract_devices_without_noc_guard(extractor, layers)
+    elapsed = Process.clock_gettime(Process::CLOCK_MONOTONIC) - started
+    puts format("[NoC LVS] Finished %s in %.2f s", extractor.name, elapsed)
+    result
+  end
+end
+
+pdk_root = ENV.fetch("PDK_ROOT", "/Users/taha.ibrah/.ciel")
+pdk = ENV.fetch("PDK", "sky130A")
+deck = File.join(pdk_root, pdk, "libs.tech", "klayout", "lvs", "sky130.lvs")
+raise "Missing SKY130 LVS deck: #{deck}" unless File.file?(deck)
+code = File.read(deck)
+# Recognize marked, normal-voltage N+ antenna diodes without a local P+ ring.
+# Their anode is the same global P substrate already used by the PDK deck.
+needle = "ndiode_terminal_p = ptap_conn.holes.interacting(ndiode_terminal_n).not_interacting(areaid_ed)"
+raise "Unsupported PDK diode derivation" unless code.scan(needle).length == 1
+code = code.sub(needle, needle + <<~'RUBY')
+
+  noc_antenna_n = ndiode_terminal_n.not_interacting(ndiode_terminal_p).not(nwell).not(hvi).not(lvtn)
+  noc_antenna_p = noc_antenna_n.sized(0.005).not(nwell).not(dnwell)
+  ndiode_terminal_p = ndiode_terminal_p.or(noc_antenna_p)
+RUBY
+needle = "connect_global(ptap_conn  , substrate_name)"
+raise "Unsupported PDK substrate connectivity" unless code.scan(needle).length == 1
+code = code.sub(needle, needle + <<~'RUBY')
+
+  connect(noc_antenna_p, ndiode_terminal_p)
+  connect_global(noc_antenna_p, substrate_name)
+RUBY
+# The SPICE masters use XD... subcircuits with AREA/PERIM properties.
+# Preserve those dimensions when converting the subcircuit into a diode.
+needle = "reader = RBA::NetlistSpiceReader::new(SubcircuitModelsReader::new)"
+raise "Unsupported PDK SPICE reader" unless code.scan(needle).length == 1
+reader_fix = <<~'RUBY'
+  class SubcircuitModelsReader
+    alias_method :element_without_noc_diode_dimensions, :element
+
+    def element(circuit, el, name, model, value, nets, params)
+      if el == "X" && model == "SKY130_FD_PR__DIODE_PW2ND_05V5" && nets.size == 2
+        area = params["AREA"]
+        perimeter = params["PERIM"]
+        raise "Missing antenna diode AREA/PERIM in reference" unless area && perimeter
+        cls = circuit.netlist.device_class_by_name(model)
+        unless cls
+          cls = RBA::DeviceClassDiode::new
+          cls.name = model
+          cls.enable_parameter("A", true)
+          cls.enable_parameter("P", true)
+          circuit.netlist.add(cls)
+        end
+        device = circuit.create_device(cls, name)
+        device.connect_terminal("A", nets[0])
+        device.connect_terminal("C", nets[1])
+        device.set_parameter("A", area)
+        device.set_parameter("P", perimeter)
+        return true
+      end
+      element_without_noc_diode_dimensions(circuit, el, name, model, value, nets, params)
+    end
+  end
+RUBY
+code = code.sub(needle, reader_fix + "\n" + needle)
+# Require top-level pin labels to agree as well as the circuit connectivity.
+# The installed deck otherwise accepts arbitrary permutations of top ports.
+needle = "#=== COMPARE ===\ncompare"
+raise "Unsupported PDK comparison entry point" unless code.scan(needle).length == 1
+comparison = <<~'RUBY'
+  #=== COMPARE ===
+  noc_layout_top = netlist.circuit_by_name($top_cell)
+  noc_reference_top = schematic.circuit_by_name($top_cell.upcase)
+  raise "Missing top circuit for pin checks" unless noc_layout_top && noc_reference_top
+  noc_layout_top.each_pin do |pin|
+    net_a = noc_layout_top.net_for_pin(pin.id)
+    net_b = noc_reference_top.net_by_name(pin.name.upcase)
+    raise "Missing reference top pin #{pin.name}" unless net_b
+    same_nets!(noc_layout_top, net_a, noc_reference_top, net_b)
+  end
+  noc_lvs_match = compare
+  if noc_lvs_match && !flag_missing_ports
+    logger.error("Top-level port labels do not match the reference.")
+    noc_lvs_match = false
+  end
+RUBY
+code = code.sub(needle, comparison)
+needle = "if ! compare"
+raise "Unsupported PDK comparison decision" unless code.scan(needle).length == 1
+code = code.sub(needle, "if ! noc_lvs_match")
+# Reuse only a checkpoint whose input/rule signature matches this invocation.
+$noc_resume = "false" unless defined?($noc_resume)
+if $noc_resume == "true"
+  raise "Checkpoint reuse is tested with KLayout 0.30.12" unless RBA::Application.instance.version == "KLayout 0.30.12"
+  raise "Missing checkpoint/signature" unless $noc_cache && $noc_key && File.file?($noc_cache) && File.file?($noc_cache + ".sha256")
+  raise "Stale connectivity checkpoint" unless File.read($noc_cache + ".sha256").strip == $noc_key
+end
+checkpoint_hook = <<~'RUBY'
+  if $noc_resume == "true"
+    noc_phase("Load verified connectivity checkpoint") do
+      holder = RBA::LayoutVsSchematic.new
+      holder.read_l2n($noc_cache)
+      raise "Checkpoint has no extracted netlist" unless holder.is_extracted?
+      cached_top = holder.netlist.circuit_by_name($top_cell)
+      raise "Checkpoint lacks physical top ports; rerun with --fresh" unless cached_top && cached_top.pin_count > 0
+      # KLayout 0.30.12 uses these aliases for the same LVS data holder.
+      _netter.instance_variable_set(:@lvs, holder)
+      _netter.instance_variable_set(:@l2n, holder)
+    end
+  else
+    noc_phase("Physical connectivity extraction") { netlist }
+    # Capture actual layout labels before serialization materializes internal names.
+    noc_phase("Create physical top ports") { netlist.make_top_level_pins }
+    if $noc_cache && $noc_key
+      noc_phase("Save connectivity checkpoint") do
+        signature = $noc_cache + ".sha256"
+        File.delete(signature) if File.exist?(signature)
+        temporary = $noc_cache + ".tmp"
+        lvs_data.write_l2n(temporary)
+        File.rename(temporary, $noc_cache)
+        File.write(signature + ".tmp", $noc_key + "\n")
+        File.rename(signature + ".tmp", signature)
+      end
+    end
+  end
+RUBY
+needle = 'logger.info("Starting SKY130 LVS comparison section")'
+raise "Missing checkpoint insertion point" unless code.scan(needle).length == 1
+if $noc_resume == "true"
+  # Keep setup, custom SPICE reader, device classes and comparison options.
+  # The device/layer derivations are already represented by the cached L2N.
+  first = code.index('logger.info("SKY130 LVS rules started")')
+  last = code.index(needle)
+  raise "Missing extraction block" unless first && last && first < last
+  code = code[0...first] + code[last..-1]
+end
+code = code.sub(needle, needle + "\n" + checkpoint_hook)
+
+# Add identity-transform groups to the in-memory LVS copy only.
+# Geometry-preserving extraction hierarchy. No polygons, labels, or devices are deleted.
+# Group placements use identity transforms; original instance transforms stay unchanged.
+module NocLvsGrouping
+  def self.shape_digest(layout, cell)
+    require 'digest'
+    digest = Digest::SHA256.new
+    layout.layer_indices.sort.each do |index|
+      digest << layout.get_info(index).to_s << "\n"
+      cell.shapes(index).each { |s| digest << s.to_s << ':' << s.prop_id.to_s << "\n" }
+    end
+    digest.hexdigest
+  end
+
+  def self.apply(layout, top, limit = 512, tile_um = 128.0, verify = false)
+    raise 'Grouping requires an editable layout' unless layout.is_editable?
+    raise 'Invalid group limit' unless limit > 0
+    tile = (tile_um / layout.dbu).round
+    raise 'Invalid grouping tile size' unless tile > 0
+    baseline_shapes = nil
+    if verify
+      baseline_shapes = {}
+      layout.each_cell { |cell| baseline_shapes[cell.cell_index] = shape_digest(layout, cell) }
+    end
+    buckets = Hash.new { |hash, key| hash[key] = [] }
+    master_counts = Hash.new(0)
+    records = 0
+    top.each_inst do |inst|
+      a = inst.cell_inst
+      point = inst.bbox.center
+      buckets[[point.x.div(tile), point.y.div(tile)]] << inst
+      master_counts[a.cell_index] += a.size
+      records += 1
+    end
+    puts "[NoC grouping] Original direct instances: #{records}; masters: #{master_counts.size}"
+    groups = []
+    copied_counts = Hash.new(0)
+    copied_records = 0
+    buckets.keys.sort.each do |key|
+      buckets[key].each_slice(limit) do |members|
+        name = format('__noc_lvs_grp_%05d', groups.size)
+        raise "Reserved group cell name already exists: #{name}" if layout.cell(name)
+        group = layout.create_cell(name)
+        members.each do |inst|
+          copied = group.insert(inst)
+          if copied.cell_inst != inst.cell_inst || copied.prop_id != inst.prop_id
+            raise 'Copy changed original cell array/transform/properties'
+          end
+          copied_counts[copied.cell_index] += copied.cell_inst.size
+          copied_records += 1
+        end
+        groups << group
+      end
+    end
+    raise 'Instance membership changed' unless copied_counts == master_counts && copied_records == records
+    top.clear_insts
+    identity = RBA::Trans.new
+    groups.each do |group|
+      inst = top.insert(RBA::CellInstArray.new(group.cell_index, identity))
+      raise 'Nonidentity group transform' unless inst.trans == identity && inst.cell_inst.size == 1
+    end
+    raise 'Incorrect group reference count' unless top.child_instances == groups.size
+    buckets.clear
+    if verify
+      baseline_shapes.each do |index, digest|
+        raise "Original shapes changed in #{layout.cell(index).name}" unless shape_digest(layout, layout.cell(index)) == digest
+      end
+      puts '[NoC grouping] PROOF PASS: each original instance copied once with identical cell/array/transform/properties; all original shapes unchanged; all group transforms identity.'
+    end
+    puts "[NoC grouping] Grouped direct references: #{groups.size}; maximum members/group: #{limit}; tile: #{tile_um} um"
+    { :original_records => records, :groups => groups.size, :masters => master_counts.size }
+  end
+end
+
+needle = "source($input, $top_cell)"
+raise "Unsupported PDK source setup" unless code.scan(needle).length == 1
+source_setup = <<~'RUBY'
+  noc_phase("Read and group layout without geometry changes") do
+    noc_layout = RBA::Layout.new(true)
+    noc_layout.read($input)
+    noc_top = noc_layout.cell($top_cell)
+    raise "Missing GDS top cell #{$top_cell}" unless noc_top
+    NocLvsGrouping.apply(noc_layout, noc_top, 512, 128.0, true)
+    source(noc_layout, noc_top)
+  end
+RUBY
+# Cached connectivity already contains the validated grouped layout.
+code = code.sub(needle, source_setup) unless $noc_resume == "true"
+# Define real ports and remove passive cells before helper groups are flattened.
+# Later full PDK simplification remains enabled; it preserves existing top ports.
+code = code.sub("#=== FLATTEN CELLS ===\nalign", "#=== FLATTEN CELLS ===\nnoc_phase('Create physical top ports') { netlist.make_top_level_pins }\nnoc_phase('Remove passive cells before flattening') { netlist.purge }\nnoc_phase('Hierarchy alignment') { align }")
+code = code.sub("  netlist.simplify", "  noc_phase('Layout simplification') { netlist.simplify }")
+code = code.sub("  schematic.simplify", "  noc_phase('Reference simplification') { schematic.simplify }")
+code = code.sub("noc_lvs_match = compare", "noc_lvs_match = noc_phase('Circuit comparison') { compare }")
+
+instance_eval(code, deck)
+  ]]></text>
+</klayout-macro>

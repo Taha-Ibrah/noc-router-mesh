@@ -4,7 +4,8 @@
 #       SUPPLY CONNECTIVITY, ANTENNA RULES, AND NOMINAL ROUTED-WIRE TIMING.
 # HOW IT WORKS: INSERT SKY130 HD FILLERS, FILL AVAILABLE CORE SPACE ON MET1-MET5,
 #               SAVE PHYSICAL VIEWS, EXTRACT ROUTED-WIRE RC, AND RUN STA.
-#               DENSITY VERIFICATION AND FULL PDK DRC/LVS FOLLOW GDS EXPORT.
+#               FULL PDK DRC/LVS FOLLOW GDS EXPORT.
+#               DENSITY VERIFICATION IS SKIPPED FOR THIS PROJECT.
 # ============================================================================
 
 # 1. Paths: use the antenna-clean pass 5 checkpoint and separate finished outputs.
@@ -138,7 +139,7 @@ set CAP_VIOLATIONS [sta::max_capacitance_violation_count]
 puts "\nFINISHING — PHYSICAL AND TIMING CHECKS"
 puts "Filler cells added: $FILLERS_ADDED"
 puts "Metal fill shapes added: $METAL_FILLS"
-puts "Metal density verification: PENDING — check the exported GDS."
+puts "Metal density verification: SKIPPED — outside the current project scope."
 puts "Antenna-violating nets: $ANTENNA_VIOLATIONS"
 puts "All signal nets routed: [design_is_routed]"
 report_design_area
@@ -154,7 +155,7 @@ if {$ANTENNA_VIOLATIONS > 0 || $SETUP_SLACK < 0.0 || $HOLD_SLACK < 0.0 ||
     error "Finishing checks are incomplete. Inspect ${REPORT}_*.rpt before continuing."
 }
 
-# 7. Final output summary. Density verification and full PDK DRC/LVS remain separate.
+# 7. Final output summary. Full PDK DRC/LVS remain separate; density is skipped.
 puts "\nFINISHING — OUTPUTS"
 puts "Physical checkpoint: ${OUTPUT}.odb"
 puts "Physical export: ${OUTPUT}.def"
@@ -164,7 +165,7 @@ puts "Constraints: ${OUTPUT}.sdc"
 puts "Extracted parasitics: ${OUTPUT}.spef"
 puts "Reports: ${REPORT}_*.rpt"
 puts "Finishing completed. Export GDS using $FILL_MAP with fill import enabled."
-puts "Next: verify GDS metal density and PDK DRC/LVS; validate fill effects on timing."
+puts "Next: complete PDK DRC/LVS; document the fill-aware timing limitation."
 
 # Embedded fill settings: based on OpenROAD-flow-scripts' SKY130 HD fill.json:
 # https://github.com/The-OpenROAD-Project/OpenROAD-flow-scripts/blob/master/flow/platforms/sky130hd/fill.json
